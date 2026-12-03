@@ -1,0 +1,8625 @@
+{
+ "generated_at": 1792863176,
+ "generated_text": "2026-10-25 01:32",
+ "links": [
+  {
+   "asset_id": "A0007",
+   "service_id": "8648",
+   "port": 8648,
+   "service_name": "HermesWebUI(103)",
+   "score": 4,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 8648"
+    },
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0487",
+   "service_id": "8096",
+   "port": 8096,
+   "service_name": "SkillsManager(103)",
+   "score": 4,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 8096"
+    },
+    {
+     "lens": "name",
+     "detail": "名称重合：skill"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "svc-ed2d90bd",
+   "port": 9120,
+   "service_name": "工具链状态盘点",
+   "score": 3,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 9120"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0320",
+   "service_id": "svc-77bcd145",
+   "port": 8090,
+   "service_name": "File Browser 免登录反代",
+   "score": 3,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 8090"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "18765",
+   "port": 18765,
+   "service_name": "agent-bridge",
+   "score": 3,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 18765"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "svc-89e21115",
+   "port": 8791,
+   "service_name": "ollama 管理面板（本机）",
+   "score": 3,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 8791"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "svc-89e21115",
+   "port": 8791,
+   "service_name": "ollama 管理面板（本机）",
+   "score": 3,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 8791"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0474",
+   "service_id": "9125",
+   "port": 9125,
+   "service_name": "TaskPipeline(103)",
+   "score": 3,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 9125"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0488",
+   "service_id": "svc-ed2d90bd",
+   "port": 9120,
+   "service_name": "工具链状态盘点",
+   "score": 3,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 9120"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0488",
+   "service_id": "19900",
+   "port": 19900,
+   "service_name": "service-19900",
+   "score": 3,
+   "confidence": "high",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 19900"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0087",
+   "service_id": "15722",
+   "port": 15722,
+   "service_name": "claude-code-direct",
+   "score": 2,
+   "confidence": "mid",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：claude、code"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0130",
+   "service_id": "15722",
+   "port": 15722,
+   "service_name": "claude-code-direct",
+   "score": 2,
+   "confidence": "mid",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：claude、code"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0235",
+   "service_id": "15722",
+   "port": 15722,
+   "service_name": "claude-code-direct",
+   "score": 2,
+   "confidence": "mid",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：claude、code"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0236",
+   "service_id": "15722",
+   "port": 15722,
+   "service_name": "claude-code-direct",
+   "score": 2,
+   "confidence": "mid",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：claude、code"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "15722",
+   "port": 15722,
+   "service_name": "claude-code-direct",
+   "score": 2,
+   "confidence": "mid",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：claude、code"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "15727",
+   "port": 15727,
+   "service_name": "hermes-watchdog-v3",
+   "score": 2,
+   "confidence": "mid",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：health、hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "8008",
+   "port": 8008,
+   "service_name": "xfyun-health-dashboard",
+   "score": 2,
+   "confidence": "mid",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：health、hermes"
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "asset_id": "A0004",
+   "service_id": "8088",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0004",
+   "service_id": "18765",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0005",
+   "service_id": "svc-7a062a66",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：deepseek"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0007",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0007",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0007",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0007",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0007",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0007",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0007",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0007",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0007",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0008",
+   "service_id": "8088",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0008",
+   "service_id": "18765",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0014",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0016",
+   "service_id": "svc-77bcd145",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：browser"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0016",
+   "service_id": "svc-f7cd94d4",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：browser"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0016",
+   "service_id": "8088",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0016",
+   "service_id": "9202",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：browser"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0016",
+   "service_id": "18765",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0056",
+   "service_id": "3001",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0056",
+   "service_id": "3004",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0057",
+   "service_id": "3001",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0057",
+   "service_id": "3004",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0058",
+   "service_id": "15723",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codex"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0058",
+   "service_id": "8088",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codex"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0058",
+   "service_id": "15724",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codex"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0058",
+   "service_id": "15726",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codex"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0066",
+   "service_id": "8088",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0066",
+   "service_id": "18765",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0079",
+   "service_id": "15722",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：claude"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "8088",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "18765",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0097",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0105",
+   "service_id": "8790",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：memory"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0124",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0140",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skill"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0140",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skill"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0154",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：message"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0184",
+   "service_id": "15722",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：code"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0185",
+   "service_id": "15724",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：desktop"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0188",
+   "service_id": "svc-9811bcb2",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：sub"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0192",
+   "service_id": "15726",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：watchdog"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0192",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：watchdog"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0193",
+   "service_id": "15723",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：switch"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0193",
+   "service_id": "15724",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：switch"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0193",
+   "service_id": "15721",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：switch"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0193",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：switch"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0209",
+   "service_id": "9211",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：model"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0218",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0225",
+   "service_id": "svc-8278d608",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：ssh"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0229",
+   "service_id": "9208",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：rpa"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0229",
+   "service_id": "8766",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：rpa"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0234",
+   "service_id": "15722",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：claude"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0237",
+   "service_id": "3001",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0237",
+   "service_id": "3004",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0238",
+   "service_id": "3001",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0238",
+   "service_id": "3004",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0240",
+   "service_id": "15723",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codex"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0240",
+   "service_id": "8088",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codex"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0240",
+   "service_id": "15724",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codex"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0240",
+   "service_id": "15726",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codex"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0242",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：log"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0243",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：log"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0244",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skill"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0244",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skill"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "19012",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9206",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9208",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9209",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9210",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "15724",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "53",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "80",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "139",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "445",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "631",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "3001",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "3004",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "4330",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "6379",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "8000",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "8080",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "8384",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "8790",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9090",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9099",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9201",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9202",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "18792",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "18801",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "22000",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "30004",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "44321",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "44322",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "44323",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9212",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9213",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9129",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "9214",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "8006",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0248",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0250",
+   "service_id": "8790",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：memory"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0251",
+   "service_id": "9211",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：model"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0252",
+   "service_id": "3001",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0252",
+   "service_id": "3004",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：codepilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0253",
+   "service_id": "3001",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0253",
+   "service_id": "3004",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0253",
+   "service_id": "8005",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0253",
+   "service_id": "9214",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0253",
+   "service_id": "8006",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0263",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0263",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0264",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0264",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0266",
+   "service_id": "svc-8278d608",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：ssh"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0278",
+   "service_id": "15723",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：wsl"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "15724",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：win"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "15726",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：v3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0289",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9119",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "19012",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9205",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9206",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9207",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9208",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9209",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9210",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "15724",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "15725",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "53",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "80",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "139",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "445",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "631",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "3001",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "3004",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "4330",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "6379",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "8000",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "8080",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "8384",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "8790",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9090",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9099",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9201",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9202",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9203",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "18792",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "18801",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "22000",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "30004",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "44321",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "44322",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "44323",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9212",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9213",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9129",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "9214",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "8006",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0291",
+   "service_id": "8008",
+   "why": "主机不同（linux vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：linux"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0293",
+   "service_id": "svc-4544a53a",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：cdp"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0293",
+   "service_id": "svc-be740aea",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：cdp"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0296",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "15726",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：v3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0297",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0298",
+   "service_id": "15722",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：claude"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0298",
+   "service_id": "18721",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 18721"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0299",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "8088",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "18765",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0300",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "19012",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 19012"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0301",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "8790",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：memory"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0303",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "15724",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：win"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0306",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "svc-8278d608",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：windows"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "15723",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：windows"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "15724",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：windows"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes、windows"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "139",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：windows"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "3389",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：windows"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "8096",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "9203",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "19191",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：windows"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "9129",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：vision"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0307",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "8096",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "9203",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0308",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "8096",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "9203",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：health、hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0309",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：health、hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0310",
+   "service_id": "svc-77bcd145",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 8090"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0310",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：v3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0310",
+   "service_id": "8095",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：资产管理器"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0310",
+   "service_id": "15726",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：v3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0310",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：v3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0314",
+   "service_id": "9208",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：rpa"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0314",
+   "service_id": "8766",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：rpa"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0316",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：v3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0316",
+   "service_id": "15726",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：v3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0316",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：v3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skill"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0317",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skill"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0318",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0319",
+   "service_id": "svc-77bcd145",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "port",
+     "detail": "资产文字里写着端口 8090"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0321",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0322",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0323",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "svc-7a062a66",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：deepseek"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0324",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "8790",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：memory"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0325",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0326",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0327",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0328",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "8790",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：memory"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0329",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0330",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "svc-1ee3e3f1",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：task"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0331",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0332",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0333",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "svc-77bcd145",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：browser"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "svc-f7cd94d4",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：browser"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "9202",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：browser"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0334",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0335",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0336",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "9206",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pipeline"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "9125",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pipeline"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0337",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0338",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0339",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0340",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0341",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0342",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "svc-4544a53a",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：cdp"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "svc-be740aea",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：cdp"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0343",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0344",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "8096",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skills"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0345",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0352",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0354",
+   "service_id": "svc-96492334",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：trae"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0354",
+   "service_id": "svc-52571ad1",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：trae"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0354",
+   "service_id": "svc-e11a83ec",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：trae"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "svc-1ee3e3f1",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：task"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "9206",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pipeline"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "9125",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pipeline"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0472",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "svc-1ee3e3f1",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：task"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "9119",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "9205",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "9206",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pipeline"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "9207",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "15725",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "8642",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "8643",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "8648",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "9125",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：pipeline"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "18040",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "15727",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0473",
+   "service_id": "8008",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0476",
+   "service_id": "8080",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：bookstack"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0478",
+   "service_id": "8005",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：plotpilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0478",
+   "service_id": "9214",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：plotpilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0478",
+   "service_id": "8006",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：plotpilot"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0479",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "8088",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "18765",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：agent"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0481",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0482",
+   "service_id": "svc-1ee3e3f1",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：task"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0483",
+   "service_id": "svc-1ee3e3f1",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：task"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "9119",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "9205",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "9207",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "15725",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "8642",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "8643",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "8648",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "18040",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "15727",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0484",
+   "service_id": "8008",
+   "why": "主机不同（101 vs 103）",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hermes"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0487",
+   "service_id": "8088",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：hub"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0487",
+   "service_id": "9203",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：skill"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0488",
+   "service_id": "svc-96492334",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：trae"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0488",
+   "service_id": "svc-52571ad1",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：trae"
+    }
+   ]
+  },
+  {
+   "asset_id": "A0488",
+   "service_id": "svc-e11a83ec",
+   "why": "只有弱名称重合",
+   "evidence": [
+    {
+     "lens": "name",
+     "detail": "名称重合：trae"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "high": 10,
+  "mid": 7,
+  "low": 0,
+  "links": 17,
+  "assets_total": 265,
+  "assets_hit": 15,
+  "services_total": 153,
+  "services_with_path_proof": 64,
+  "dropped": 760
+ }
+}

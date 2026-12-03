@@ -1,0 +1,78 @@
+{
+  "project_id": "p-007c76a0",
+  "note": "上货台项目资料清单。路径相对 workspace 根；category: control/design/report/test/code/log/image/data/doc；stage_no 对应业务阶段：1=1.0初筛 2=2.0导入 3=2.5商品库 4=3.0精筛 5=4.0检测 6=4.1审核 7=5.0导出，-1=跨阶段",
+  "items": [
+    {
+      "path": "上货台/docs/项目总需求台账.md",
+      "category": "control",
+      "name": "项目总需求台账（S0-S5 全量任务与状态）",
+      "stage_no": -1
+    },
+    {
+      "path": "上货台/docs/当前执行计划.md",
+      "category": "control",
+      "name": "当前执行计划",
+      "stage_no": -1
+    },
+    {
+      "path": "上货台/docs/上货台-最终交付前现状调查报告.md",
+      "category": "report",
+      "name": "最终交付前现状调查报告（15 节 24 问）",
+      "stage_no": -1
+    },
+    {
+      "path": "上货台/docs/阶段0-现状审计报告.md",
+      "category": "report",
+      "name": "阶段0 现状审计报告",
+      "stage_no": -1
+    },
+    {
+      "path": "上货台/docs/媒体对账-阶段一-20261025-0534.md",
+      "category": "test",
+      "name": "阶段一 媒体三方对账（源JSON×库×磁盘）",
+      "stage_no": 3
+    },
+    {
+      "path": "上货台/docs/每轮修改与验收记录.md",
+      "category": "report",
+      "name": "每轮修改与验收记录（实施流水）",
+      "stage_no": -1
+    },
+    {
+      "path": "上货台/docs/缺陷与阻塞清单.md",
+      "category": "report",
+      "name": "缺陷与阻塞清单（D-01…D-32 / N-01）",
+      "stage_no": -1
+    },
+    {
+      "path": "上货台/docs/本轮总控整改验收报告.md",
+      "category": "report",
+      "name": "本轮总控整改验收报告",
+      "stage_no": -1
+    },
+    {
+      "path": "上货台/docs/4.1主图人工审核-阶段A审计.md",
+      "category": "design",
+      "name": "4.1 主图人工审核 · 阶段A审计",
+      "stage_no": 6
+    },
+    {
+      "path": "上货台/docs/4.1主图人工审核-阶段C交付.md",
+      "category": "design",
+      "name": "4.1 主图人工审核 · 阶段C交付",
+      "stage_no": 6
+    },
+    {
+      "path": "上货台/docs/4.1主图人工审核-阶段C1第二批.md",
+      "category": "design",
+      "name": "4.1 主图人工审核 · 阶段C1第二批",
+      "stage_no": 6
+    },
+    {
+      "path": "上货台/docs/归档-非本项目-EGO三项.md",
+      "category": "doc",
+      "name": "归档 · 非本项目 EGO 三项（边界说明）",
+      "stage_no": -1
+    }
+  ]
+}

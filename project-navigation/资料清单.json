@@ -1,0 +1,144 @@
+{
+  "project_id": "p-b0e5dcc0",
+  "note": "路径相对 workspace 根；category: control/design/report/test/code/log/image/data/doc。改这里就等于改自动发布的名单（同步.py 监听清单与文件 mtime，变了自动发）。",
+  "items": [
+    {
+      "path": "项目导航/PROJECT_NAVIGATION_SYSTEM.md",
+      "category": "control",
+      "name": "项目控制文档",
+      "stage_no": -1
+    },
+    {
+      "path": "项目导航/PROJECT_NAVIGATION_MAINLINE_GUARD_DESIGN.md",
+      "category": "design",
+      "name": "主线保护器设计草案",
+      "stage_no": 6
+    },
+    {
+      "path": "项目导航/服务器.py",
+      "category": "code",
+      "name": "公共状态服务器（含资料库接口）",
+      "stage_no": 6
+    },
+    {
+      "path": "项目导航/资料库.py",
+      "category": "code",
+      "name": "资料库模块",
+      "stage_no": 6
+    },
+    {
+      "path": "项目导航/资料发布.py",
+      "category": "code",
+      "name": "资料发布脚本（去重 + 版本）",
+      "stage_no": 6
+    },
+    {
+      "path": "项目导航/同步.py",
+      "category": "code",
+      "name": "本地同步程序（快照 + 资料）",
+      "stage_no": 6
+    },
+    {
+      "path": "项目导航/导航库.py",
+      "category": "code",
+      "name": "导航库（数据库封装）",
+      "stage_no": 1
+    },
+    {
+      "path": "项目导航/主线保护.py",
+      "category": "code",
+      "name": "主线保护器（A/B/C/D/E 判定）",
+      "stage_no": 6
+    },
+    {
+      "path": "项目导航/迁移_guard.py",
+      "category": "code",
+      "name": "主线保护器增量迁移",
+      "stage_no": 6
+    },
+    {
+      "path": "项目导航/_测试_资料库.py",
+      "category": "test",
+      "name": "资料库验收（39 项，含公网）",
+      "stage_no": 6
+    },
+    {
+      "path": "项目导航/资料清单.json",
+      "category": "data",
+      "name": "自动发布名单",
+      "stage_no": 6
+    },
+    {
+      "path": "项目导航/导航API.py",
+      "category": "code",
+      "name": "导航接口（资料/暂缓池/同步状态）",
+      "stage_no": 3
+    },
+    {
+      "path": "项目导航/_测试_插件界面.py",
+      "category": "test",
+      "name": "插件界面数据链路验收（40 项）",
+      "stage_no": 3
+    },
+    {
+      "path": "plugins/dsh-taskcenter-ui/client/taskcenter-client.js",
+      "category": "code",
+      "name": "插件界面（资料页签/暂缓池/同步条）",
+      "stage_no": 3
+    },
+    {
+      "path": "任务图谱/_验收_单项目页.png",
+      "category": "image",
+      "name": "任务图谱单项目页截图（历史验收图）",
+      "stage_no": 3
+    },
+    {
+      "name": "V3 交接资料（12 节）",
+      "stage_no": -1,
+      "category": "report",
+      "path": "项目导航/V3_HANDOFF.md"
+    },
+    {
+      "name": "报告生成与发布器",
+      "stage_no": -1,
+      "category": "code",
+      "path": "项目导航/报告.py"
+    },
+    {
+      "name": "视觉原型前端（两套方案）",
+      "stage_no": 2,
+      "category": "code",
+      "path": "项目导航/web/src/App.jsx"
+    },
+    {
+      "name": "视觉原型样式（深色/半屏）",
+      "stage_no": 2,
+      "category": "code",
+      "path": "项目导航/web/src/styles.css"
+    },
+    {
+      "name": "视觉原型验收（25 项）",
+      "stage_no": 2,
+      "category": "test",
+      "path": "项目导航/web/_验_视觉.mjs"
+    },
+    {
+      "name": "方案A 半屏截图",
+      "stage_no": 2,
+      "category": "image",
+      "path": "项目导航/web/_验收/A-纵向主线-720x900.png"
+    },
+    {
+      "name": "方案B 半屏截图",
+      "stage_no": 2,
+      "category": "image",
+      "path": "项目导航/web/_验收/B-Flow图谱-720x900.png"
+    },
+    {
+      "category": "report",
+      "path": "项目导航/报告/visual-prototype.md",
+      "name": "第四批交付报告（视觉原型 + V3 登记）",
+      "stage_no": 2
+    }
+  ]
+}

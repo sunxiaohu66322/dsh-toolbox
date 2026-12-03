@@ -1,0 +1,42 @@
+{
+  "project_id": "p-0a83efab",
+  "note": "抖音知识库采集系统 V3.0 资料清单。路径相对 workspace 根；category: control/design/report/test/code/log/image/data/doc。name 前缀写分类目录，便于在公开站区分七级结构。stage_no 对应 V3.0 八阶段：1=现状冻结 2=账本对账 3=Ego控制 4=同步队列task_id 5=下载STT理解闭环 6=API监控页 7=回归验收 8=备份交付，-1=跨阶段",
+  "items": [
+    {
+      "path": "重建车间/docs/00-项目控制/控制文档-抖音知识库采集系统.md",
+      "category": "control",
+      "name": "[00-项目控制] 控制文档（换会话只读这一份就能接上）",
+      "stage_no": -1
+    },
+    {
+      "path": "重建车间/docs/01-调查报告/V3.0-现状调查与证据报告-20261025.md",
+      "category": "report",
+      "name": "[01-调查报告] V3.0 现状调查与证据报告（13 节）",
+      "stage_no": 1
+    },
+    {
+      "path": "重建车间/docs/02-实施记录/20261025-归档系统建立.md",
+      "category": "report",
+      "name": "[02-实施记录] 20261025 归档系统建立与验证",
+      "stage_no": -1
+    },
+    {
+      "path": "重建车间/docs/05-对话归档/20261025-ChatGPT交接与归档落地.md",
+      "category": "doc",
+      "name": "[05-对话归档] 20261025 ChatGPT 四步交接与归档落地（含网址清单）",
+      "stage_no": -1
+    },
+    {
+      "path": "重建车间/docs/02-实施记录/20261025-阶段0-1-状态可信度修复.md",
+      "category": "report",
+      "name": "[02-实施记录] 20261025 阶段0-1 状态可信度修复（含实测证据）",
+      "stage_no": -1
+    },
+    {
+      "category": "report",
+      "path": "重建车间/docs/02-实施记录/20261025-入口口径与公网域名.md",
+      "stage_no": -1,
+      "name": "[02-实施记录] 20261025 入口口径统一 + 公网域名接入 + 只读闸门"
+    }
+  ]
+}

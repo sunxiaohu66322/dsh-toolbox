@@ -1,0 +1,897 @@
+{
+ "generated_at": "2026-11-30T16:36:01",
+ "repo": "dsh-project-navigation",
+ "file_count": 126,
+ "total_bytes": 1907345,
+ "skipped_reparse_points": [
+  {
+   "path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\node_modules",
+   "note": "重解析点，未跟随"
+  }
+ ],
+ "errors": [],
+ "files": [
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "8189系统-AI读取说明.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\8189系统-AI读取说明.md",
+   "bytes": 11223,
+   "sha256": "dfba1b1a4bf5350e408676b479d0e3b899d8bf293d3250afb48fb24411d22609"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_fix_pack.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_fix_pack.py",
+   "bytes": 4490,
+   "sha256": "8fada736ea4a4322718d60db9daecda7263b02233b9755f024166ec4a39bc50a"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_tmp_bind列.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_tmp_bind列.py",
+   "bytes": 543,
+   "sha256": "2b586d410906bc8162489a22b5ab34c4147ba251bb665c41ab3489597e9f3c9d"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_tmp_pub11.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_tmp_pub11.py",
+   "bytes": 750,
+   "sha256": "0549816109f932f35531fe471897084a92446a4b753a7b7e9d536d3e009ec326"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_tmp_发报告.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_tmp_发报告.py",
+   "bytes": 11004,
+   "sha256": "37cc05033c357559363891cdc419dea5a5a4b464439e8c779dc31f93b3487f27"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_tmp_探依赖.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_tmp_探依赖.py",
+   "bytes": 779,
+   "sha256": "d1b386811ce9355dfd151eba02d505f901b95ff21141fb01c7aeb52516ded23c"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_tmp_探防重.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_tmp_探防重.py",
+   "bytes": 834,
+   "sha256": "58f3f13e0be945ac177f17386d9c2ae13350cbc0a7f0a86a880c75db634dddc2"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_tmp_记阻塞.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_tmp_记阻塞.py",
+   "bytes": 1009,
+   "sha256": "6f481e25b6cd5675fbfd3c2ad920778ebdabbf9c145fe96ccf3f3061a75732c6"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_写回_本批状态.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_写回_本批状态.py",
+   "bytes": 3974,
+   "sha256": "6f3fd8809a6bc4bbd459e87b618eeffccca0321e4cc8a46c6459cd66aaa6b0c4"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_升级协议V3.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_升级协议V3.py",
+   "bytes": 8090,
+   "sha256": "ee126226fa1ce6767bc428889b670374f80bf3fffa8a9e62a5508e266a26c76c"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_101评估.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_101评估.py",
+   "bytes": 27218,
+   "sha256": "62922451208e9022f31e02543c6c63ee1d56d8619347048a1dce10e82a1182e7"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_103评估.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_103评估.py",
+   "bytes": 2806,
+   "sha256": "482556e87c54fdb80d619d5beb83b65e6060cfbf630d2c2a27888db35f74a88c"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_换脸资料.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_换脸资料.py",
+   "bytes": 7284,
+   "sha256": "c6c1a0c2a7ee2376d3e72d7fe4e4d83cea53c6f44fbb8b3457c9f7e3101b55f9"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_本批报告.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_本批报告.py",
+   "bytes": 5924,
+   "sha256": "a6eb1c27b32ce3564f07974174c9eeca32737060d527a5cdfa9ef6de32fce0d2"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_本批收尾.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_本批收尾.py",
+   "bytes": 2286,
+   "sha256": "479d3b98cbe4775014c3967283720da73ce98779e2cb969b5037d687ade90a7e"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_第六批.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_第六批.py",
+   "bytes": 4048,
+   "sha256": "5aa5a4d450da863ef004f9d47627137ffb514cda1861260b15dc4ace8ed6f563"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_第十一批.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_第十一批.py",
+   "bytes": 9142,
+   "sha256": "e80297bcf8799df96c498046c25d95d4d83528e6c8160d54625294ff4cac4b7f"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_第十三批.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_第十三批.py",
+   "bytes": 2671,
+   "sha256": "f5495128c8bda43ca0015450fdbceb87e5fac577aecd511b93cc367362720e98"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_第十二批.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_第十二批.py",
+   "bytes": 13616,
+   "sha256": "17354748ce002e62804138455f03fea832d7356a0feac061338c2fd3de2cd9b1"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_发布_第十批.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_发布_第十批.py",
+   "bytes": 5924,
+   "sha256": "be734c1cf948cf2aa518b48d5aa60a4487715ed329737cfc82bcb60b4e17065f"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_回读_第六批.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_回读_第六批.py",
+   "bytes": 2369,
+   "sha256": "fd4b66f78b982bb3717a89480a693986c5d6ba134e3ecb46e1a135b2733297f3"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_建_上货台项目.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_建_上货台项目.py",
+   "bytes": 6052,
+   "sha256": "7881e4285b7e7c32df585360dfb73c29138e9b435f93f5163610bae43cca0a95"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_建_抖音项目.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_建_抖音项目.py",
+   "bytes": 6744,
+   "sha256": "2583b7972399c68cb01449844e5b5779e8f6ceae63cfab57474d51d9564748c4"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_建_换脸项目.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_建_换脸项目.py",
+   "bytes": 5476,
+   "sha256": "80e19aea35d2d6ceafa21b00e81766718cfb69279454c0d477c0dc0dd03808c6"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_收尾_第九批.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_收尾_第九批.py",
+   "bytes": 17575,
+   "sha256": "c3550b6251997ab95dfbc6ff2c8ae714bd9e0d1dbcc81078e0c501240c178933"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_收尾_第六批.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_收尾_第六批.py",
+   "bytes": 8346,
+   "sha256": "9d606dd35d8e44f56744e07d5f073d8dbbb76a6426fa7c136446c0904fbeb5ba"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_更新_抖音进度.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_更新_抖音进度.py",
+   "bytes": 6431,
+   "sha256": "70edc5f142736a9894dae05107d4763159bfafaef6d37795bc15e10d06a757f7"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_查_navlog.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_查_navlog.py",
+   "bytes": 1175,
+   "sha256": "943b3b8547e849cc7e1c2b3a4e18e1d3b9c6607eb01183fcdf2289b97e4be515"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_查_schema.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_查_schema.py",
+   "bytes": 1376,
+   "sha256": "55ceb062a7fd004335945d249430f288fe9205c84e16c74405cdb5540916d0ab"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_查_V3登记.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_查_V3登记.py",
+   "bytes": 1474,
+   "sha256": "b6899f373ce15175a6b7c352a8a333c6694c6d167d48bf12562605b240e44f07"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_查_导入解析现状.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_查_导入解析现状.py",
+   "bytes": 2427,
+   "sha256": "59c61f3eec15839eea090fe96adf00190d8d4da254a0d63b58c609a6f1d06cc4"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_查_日志实况.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_查_日志实况.py",
+   "bytes": 983,
+   "sha256": "f19bb29180ed551d016daf3ac2a0aeb741371bccf724e64ae71fca43b3bf68b7"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_查_真实库.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_查_真实库.py",
+   "bytes": 1286,
+   "sha256": "6d4cabb9506b5cc471e2f6f25793c0fbbeabb3f2e054cb88b31cf1094b2e106d"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_查_返回结构.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_查_返回结构.py",
+   "bytes": 2693,
+   "sha256": "7fc9db9897513d44142b2b3a303423f65b454c93a8000a84b7715004c1f3ddf5"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_查_项目清单.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_查_项目清单.py",
+   "bytes": 938,
+   "sha256": "aebb3c5c1e6e72573f58d74c8ae3d1093c9a89d9c69d47d094afde29f5f50bd7"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_测试_导入V2.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_测试_导入V2.py",
+   "bytes": 6263,
+   "sha256": "9c7526031aba2135e9d04b117e5eb9a6736bd9ede0b4b741e7c3995c443dbce3"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_测试_接口V2.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_测试_接口V2.py",
+   "bytes": 4833,
+   "sha256": "688e7e01893a262ef566829d5b6190a32632598a3f6c2a5e4f77b0bb60f2a56f"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_测试_插件界面.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_测试_插件界面.py",
+   "bytes": 13153,
+   "sha256": "afef10d61fe542c08f80ee4f844aca0cf540dc6246bf9d97d2d655a68b91aa87"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_测试_服务器安全.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_测试_服务器安全.py",
+   "bytes": 9829,
+   "sha256": "00cc22f19696f46ee2cc822bffa3e24f3fb6f4606682b30c0d616338532a6446"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_测试_校准V2.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_测试_校准V2.py",
+   "bytes": 3933,
+   "sha256": "435e6468b516f0c166879fee7bdc670bdf4907444ee29da8f5b9d538b8d5c41d"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_测试_端到端.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_测试_端到端.py",
+   "bytes": 19644,
+   "sha256": "1bd64aba66dd8dd5043907c15de1c6ae1d4c0bddd5462c9598793fe99479e31f"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_测试_资料库.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_测试_资料库.py",
+   "bytes": 12568,
+   "sha256": "d7d63c5cace85a62d206c258f8a071314198a9b7e07c55946d1627638e0815bd"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_生成_上货台资料索引.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_生成_上货台资料索引.py",
+   "bytes": 5914,
+   "sha256": "4bc2ed97c104739be1b98a41b2278fd0f45b9ae5382a806865a505701ddc1be6"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_生成_第六批文档.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_生成_第六批文档.py",
+   "bytes": 30801,
+   "sha256": "faa9234d501cbfe4c25328f8961fd0d10a03e9b8980057e13a63910c496f25c1"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_登记_V3.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_登记_V3.py",
+   "bytes": 4128,
+   "sha256": "bbda5b08104631a7fe12947b1bae598223de771de603ac43d29cd3ce4b772b15"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_诊断_插件popup.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_诊断_插件popup.py",
+   "bytes": 3773,
+   "sha256": "ad74a3de8d7a7d8064d1b401601478d3a1aee07f87059db9242d125960bbc32b"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_调查_现状.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_调查_现状.py",
+   "bytes": 2367,
+   "sha256": "5a59456d997b01d816184d1f933929371825c6b6ab4bde7bae4bbd9b0eb0b8d3"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_重启9180_一次.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_重启9180_一次.py",
+   "bytes": 4898,
+   "sha256": "29959547e86f924e3568c1e84e93c9ce6aa3097a623843f09cdce3333b187490"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_静态服务.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_静态服务.json",
+   "bytes": 655,
+   "sha256": "77cdb49ef523bbea148e8b84f782d7d240beb3ab42ce8de6c46c523902d02816"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_验_导入V2.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_验_导入V2.py",
+   "bytes": 3788,
+   "sha256": "7be52263fad9487b3964cee25e816119a5417da1665a2072d8b11dc8a2489586"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_验收_D段_9180.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_验收_D段_9180.py",
+   "bytes": 4795,
+   "sha256": "238b54932d619561964f34cda3606736bd73c3181c88a9a508200162c4a8bced"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_验收_D段_端到端.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_验收_D段_端到端.py",
+   "bytes": 7831,
+   "sha256": "5814f24988be2e96f29cf88445389025affafd1e91e6b243b6261a59f252e27c"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "_验收_D段_端到端B.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\_验收_D段_端到端B.py",
+   "bytes": 7277,
+   "sha256": "78795a267434d096264e7a381e3d2a948e00e57263edb153653d6f7232f0e3eb"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "AI总指挥协议_V1.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\AI总指挥协议_V1.md",
+   "bytes": 7147,
+   "sha256": "35c7f72a3adb82ab8fb95957dc98eab6001492cd95fcc4c09b0646e0e85c216b"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "AI总指挥协议_V3.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\AI总指挥协议_V3.md",
+   "bytes": 13161,
+   "sha256": "1b11275bb680a7e1cb064f5fa1a11c542ecaf9e93d72a2bf8bc364c0b41f5ded"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "CHATGPT_NAV_BRIEF.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\CHATGPT_NAV_BRIEF.md",
+   "bytes": 3775,
+   "sha256": "9c384db53c498700b080df926aeca7db0e7a21357c8d77f9bc436438c0e766d3"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "CHATGPT_NAVIGATOR_PROTOCOL.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\CHATGPT_NAVIGATOR_PROTOCOL.md",
+   "bytes": 12680,
+   "sha256": "250a5a9b52b1a7b944f6e3aa2e57c262f1dd24824eedf962003de71c10d55a02"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "GOAL_ROADMAP_AUDIT.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\GOAL_ROADMAP_AUDIT.md",
+   "bytes": 7410,
+   "sha256": "b6d0d1ea0339631208610a34f119e6aa7f35a70f244fe86cd1df7e058626783d"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "NAV_CURRENT_STATE.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\NAV_CURRENT_STATE.md",
+   "bytes": 5887,
+   "sha256": "a7f94bd70e2394b3041eba241988def770e0006d5278da4bed7ac4c3148ee4ec"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "NAV_REPORT_VERIFY.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\NAV_REPORT_VERIFY.md",
+   "bytes": 4240,
+   "sha256": "308ba9949a3795f9bfb578da5ec603d9f02cfdcee5b5eed8b850f83d6f197ad6"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "PROJECT_NAVIGATION_MAINLINE_GUARD_DESIGN.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\PROJECT_NAVIGATION_MAINLINE_GUARD_DESIGN.md",
+   "bytes": 30884,
+   "sha256": "81b8fbcbb7e2cfa14b3b9c6211dcd08e2d6d489777bef2788670b37758716411"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "PROJECT_NAVIGATION_SYSTEM.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\PROJECT_NAVIGATION_SYSTEM.md",
+   "bytes": 34977,
+   "sha256": "05f5513fac65102467c3657b52dfcc3a9d20efa51c0cba7292fd829349e5755e"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "SESSION_BINDING_AUDIT.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\SESSION_BINDING_AUDIT.md",
+   "bytes": 5312,
+   "sha256": "c9d11dd6e084fc9c13ca8fcf4000e93c55d93f7be4b74db2c0198c2b205d3f94"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "V3_HANDOFF.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\V3_HANDOFF.md",
+   "bytes": 10681,
+   "sha256": "8ffaeef42dcb96cd814194e3b50b772423275ae1a0ce847323a100e078b80abf"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "V3_PHASE1_PLAN.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\V3_PHASE1_PLAN.md",
+   "bytes": 5153,
+   "sha256": "d77b3a1caf3709b5a71c71d50bbf12bf685eafe76949bf7ec2d99f23dc1fad3f"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "上货台资料清单.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\上货台资料清单.json",
+   "bytes": 2558,
+   "sha256": "62613d25625b1739d06ddb46fe91d59d8d4d1ab3e47e30ec091c01a6e4da9a6a"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "主线保护.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\主线保护.py",
+   "bytes": 23449,
+   "sha256": "21fbbcad62dc565c08743c806d8a76f3eb4c56009d136613f76126cd5fecff9e"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "公网前缀.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\公网前缀.json",
+   "bytes": 27333,
+   "sha256": "9924679a31f1dc5e76e4d41db24784aa9228939127a6ff04537b636820b13a1c"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "公网发布.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\公网发布.py",
+   "bytes": 27216,
+   "sha256": "0d1c8de31ca78f54e87382c60d076235237040261e1f6a5005d48f819076f460"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "分析包.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\分析包.py",
+   "bytes": 40011,
+   "sha256": "e6f778f52c142e9c44a7d9180270245f98b2ddc39df7020273b1fcfc28cffca5"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "初始化项目.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\初始化项目.py",
+   "bytes": 10318,
+   "sha256": "8bc33031dd1789ee895482ca0ccf55fbd8ff079b0dd85a70cd5931578d5c87e2"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "发布助手.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\发布助手.py",
+   "bytes": 32173,
+   "sha256": "b8747ac8250169f4fe0f5ef54c54729987925840041ce40af3fd34dfa2c41c27"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "同步.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\同步.py",
+   "bytes": 19326,
+   "sha256": "80a7df40a75a37d66022f87d563bf88a3d54a6eaecc8d7560645605bf8f457ea"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "启动-发布助手.cmd",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\启动-发布助手.cmd",
+   "bytes": 1543,
+   "sha256": "b8aa969e2ee04d250a9e30447a5182700d4fa354199b0a3ed437b1adac334696"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "导航API.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\导航API.py",
+   "bytes": 37440,
+   "sha256": "6efa6732fddef516bf85dbf34e8d87b9826c09a688c3bf2172d740d973d020fd"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "导航库.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\导航库.py",
+   "bytes": 63869,
+   "sha256": "d80071ae2a2648342558d7fda9e94c85079051a0d2c43fe6863c3447e4e49d82"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "导航日志.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\导航日志.py",
+   "bytes": 8259,
+   "sha256": "f51014b31b4d152d5cb2d34f48508b35410d3f410941d470eff55eaddf60a418"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "抖音资料清单.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\抖音资料清单.json",
+   "bytes": 1953,
+   "sha256": "cd600dc254cdc099b997a86bd45d558179cad85b8f227648003e3d4f12342ba7"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告.py",
+   "bytes": 8156,
+   "sha256": "4a8045f25031fe7fa8480d160c6aae12ee917a1b12bf9c43d36c371a59c15c3e"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "挂载任务.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\挂载任务.py",
+   "bytes": 5980,
+   "sha256": "8675f08e13d7c83c3e9d63f4db415c68f5de1d1597b2753cb36077defb976a4a"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "换脸资料索引.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\换脸资料索引.json",
+   "bytes": 19684,
+   "sha256": "ba65f46ad2b0d4892ce1264000b0e65519e40cf5418bad21ef7caa51d22ecfe1"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "更新进度.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\更新进度.py",
+   "bytes": 5023,
+   "sha256": "c018c74773451b06982462f2541729922dc21274bed0cca6b3668bd410e1e050"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "服务器.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\服务器.py",
+   "bytes": 106387,
+   "sha256": "d66f866c3b995455b3a581ae5d6d1524d4ec5aad6ad5b2a575ad0c62249eb735"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "生成项目说明书.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\生成项目说明书.py",
+   "bytes": 39135,
+   "sha256": "b7ab751a4dc98c56592eae650603489bef0dcbe693fa5c1a9225fe7c905e8ab3"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "资料发布.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\资料发布.py",
+   "bytes": 15910,
+   "sha256": "2cb3169e3939eaefd721ca35779ff03d6945ce83941cbc37c329e7d6d9ab55f3"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "资料库.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\资料库.py",
+   "bytes": 17091,
+   "sha256": "06ccefe6d8fe9d3a82e68e9f44cd6be5d423b7e0a27711aca5173305f7869fef"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "资料清单.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\资料清单.json",
+   "bytes": 4145,
+   "sha256": "580ca0b4bb20511b67a15c3b9fc8bf06b13c711b51cca0f9c36b8f60d5da1c47"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "迁移_guard.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\迁移_guard.py",
+   "bytes": 5289,
+   "sha256": "d7c37b550edf5d840953dc46c4dbb88777d93b90c2fa06ef02aad6fb16427014"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "迁移_v1.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\迁移_v1.py",
+   "bytes": 8128,
+   "sha256": "b210b64529ac3f42b2f528bc9ff8e98bbfbec96997bdf3acf9092bbfd2c37a87"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "运维.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\运维.py",
+   "bytes": 27581,
+   "sha256": "e3eb09d95bb3806aa20f14e62c0820f6c09a5e53004a3ee63556585f42cb24c9"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "配置.example.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\配置.json",
+   "bytes": 286,
+   "sha256": "956fba54d6b84e942697355fc48443bd6f386bf46ab5b7752daa8fd83b649edd"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/index.html",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\index.html",
+   "bytes": 754,
+   "sha256": "ca25e6d5d35e8c50810b51b6598cd06f4f6cefdb65f8d33a8942b992b0dbd968"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/package.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\package.json",
+   "bytes": 392,
+   "sha256": "dab5ae44a1bc23e076abcd7fda1d7af3603fb980d3b306b91b59c7a398f33b80"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/vite.config.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\vite.config.js",
+   "bytes": 395,
+   "sha256": "62820d226c960d7cfa580b6bbfc59bfcb1ec6ad9e78e285097b6ce2336b8b049"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/_验_视觉.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\_验_视觉.mjs",
+   "bytes": 9361,
+   "sha256": "c302fa785c0f00633b698cdd686f2fff29378b6839af65b177ed4f1d05ac22fe"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/_验收/A-窄屏560.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\_验收\\A-窄屏560.png",
+   "bytes": 158356,
+   "sha256": "a3f7365f9db06811519227191360d75a97c49075c77c3540b853b97100de2c56"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/_验收/A-纵向主线-720x900.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\_验收\\A-纵向主线-720x900.png",
+   "bytes": 182930,
+   "sha256": "de5ab390f492d2056f556dc01af33dc44d16a2787efd0b40a0bdade304c873df"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/_验收/B-Flow图谱-720x900.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\_验收\\B-Flow图谱-720x900.png",
+   "bytes": 139204,
+   "sha256": "795642cc711d1097e09c8e95e33a40a513246a3e16743543aa2c732c8d0790bf"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/_验收/B-Flow展开后-720x900.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\_验收\\B-Flow展开后-720x900.png",
+   "bytes": 139204,
+   "sha256": "795642cc711d1097e09c8e95e33a40a513246a3e16743543aa2c732c8d0790bf"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/src/App.jsx",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\src\\App.jsx",
+   "bytes": 19660,
+   "sha256": "3ed06f6fa531d6123ab8dedfef728c2152ebdcaab914606adca90588da5998aa"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/src/main.jsx",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\src\\main.jsx",
+   "bytes": 290,
+   "sha256": "7813556724dc0b13ab322b1dc6543d1788cebb842a6b6e34170c8cc5a9172d28"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "web/src/styles.css",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\src\\styles.css",
+   "bytes": 11681,
+   "sha256": "58480f83126f037ef0216e3e929ad6385a5cc5d354f99521811d025566b7a3d5"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "tests/p0_acceptance.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\tests\\p0_acceptance.py",
+   "bytes": 11996,
+   "sha256": "5d3c373a3250adbb102737993ef43eee22f83d6954563d4502d9add5102852c8"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/103-diagnostic-hub-assessment.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\103-diagnostic-hub-assessment.md",
+   "bytes": 20333,
+   "sha256": "5bffa03f1ab3ade80d1b36e5f2f5a8cab85be56865b5d4543e6e75e33dc7d52c"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/20261025-1141-visual-prototype.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\20261025-1141-visual-prototype.md",
+   "bytes": 4998,
+   "sha256": "edebd50a882b4f4d281b961bfffb3877b74bee318708e0272fc35b401bfb8539"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/20261025-1143-visual-prototype.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\20261025-1143-visual-prototype.md",
+   "bytes": 4998,
+   "sha256": "1dc4b731113ea4650ad728ffcb9be9e64a9f09b07d7079a363c7129f56f6824c"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/batch10-state-alignment.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\batch10-state-alignment.md",
+   "bytes": 6232,
+   "sha256": "4fe07155dd20fd1c9dd9eefd6a13375b86c7faac6b0bd008ac642391b0e91edb"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/batch11-flow-audit.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\batch11-flow-audit.md",
+   "bytes": 10232,
+   "sha256": "414ef96f07637a38768409ad2ffacaf151fbfa5e7f8e0eb7b1758995b32e8a77"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/batch11-flow-right-pane.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\batch11-flow-right-pane.md",
+   "bytes": 9290,
+   "sha256": "ad903a8acc73106b0313d54a35584228920b4feb96eaa39065074503d14542de"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/batch12-import-log-prompt.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\batch12-import-log-prompt.md",
+   "bytes": 13230,
+   "sha256": "5d0007f27fa10fb26f589b3ebc0758000293fbb1cb27075ba29618a0cb714c34"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/batch12-plugin-addressing.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\batch12-plugin-addressing.md",
+   "bytes": 14485,
+   "sha256": "f3af9447eaa80727b0348cd2f769ad26e670dd6dceea37111c4d16d97c9f474b"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/batch13-nav-slim-flow-link.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\batch13-nav-slim-flow-link.md",
+   "bytes": 6674,
+   "sha256": "8d0ab6ad0b1586ef004790f254353101a7ca59f609e5e91ad80ed3f71f0872fc"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/batch6-nav-audit.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\batch6-nav-audit.md",
+   "bytes": 2921,
+   "sha256": "137e68034e05377334708ce55dc4c8b47537917d36107160f85939fb7daac6e8"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/batch7-restart-acceptance.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\batch7-restart-acceptance.md",
+   "bytes": 10445,
+   "sha256": "e4836d59ef149766cf70a8b8fc3e6595fd070ebad9c7987bfb5845c5ba480881"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/batch9-version-calibration.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\batch9-version-calibration.md",
+   "bytes": 12197,
+   "sha256": "f1007b6f723f92cf97521f50e21dc655f53e3b5e5efc24ea12dc51b40c0dfb1f"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/final-acceptance-navigation-20261025.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\final-acceptance-navigation-20261025.md",
+   "bytes": 13596,
+   "sha256": "08991f95a63d29937738be447537ee0b48cc253964711f98bd6dce53b5f0425d"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/nav-signal-calibration.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\nav-signal-calibration.md",
+   "bytes": 14561,
+   "sha256": "6c5d0d5bcbae7a81c44f4c65945f261bda314a3fc8cdc039f62585a6d80be240"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/server-101-migration-assessment.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\server-101-migration-assessment.md",
+   "bytes": 25914,
+   "sha256": "33c818334c129c4653969cd8d4059099a50b53b4f4fe00e769c136902e725e5a"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/visual-prototype.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\visual-prototype.md",
+   "bytes": 4984,
+   "sha256": "c3a2c17f5cddfb6df73c6caad429025bdd5241d7a3837be1d46845fbf53bc033"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/公网链路排障与稳定性整改-20261026.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\公网链路排障与稳定性整改-20261026.md",
+   "bytes": 8763,
+   "sha256": "85637e5a8cae5e45808d15c2a1b5d30567e52ef002205ed510e0bb82c778de69"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "报告/目标导入V2修复-20261026.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\报告\\目标导入V2修复-20261026.md",
+   "bytes": 12322,
+   "sha256": "bca01c1d99307a25ac1e5a095e7cfcaa356fb8ed8bed6a6142264c0f86b84ca9"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "data/docs_queue.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\data\\docs_queue.json",
+   "bytes": 59,
+   "sha256": "7d3cd0f68b07b4109d2795efe8f1f20df33a20048bcd9c6ff20d70199c6307b8"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "data/pids.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\data\\pids.json",
+   "bytes": 169,
+   "sha256": "7f812bf0fca91d7881fa9dff0f06d509ec9f612e5d6027d58c76e6c9b4cc4a80"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "data/queue.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\data\\queue.json",
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "data/synced_hash.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\data\\synced_hash.json",
+   "bytes": 338,
+   "sha256": "6eacf787db4b1ffe0bf5318e175f869e24cd32d5bf862cd0e2c1ca6028ae6b4f"
+  },
+  {
+   "repo": "dsh-project-navigation",
+   "repo_path": "data/public/index.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\data\\public\\index.json",
+   "bytes": 1419,
+   "sha256": "aa7a98dd63bc2c11767fe064773cfed92cf283ec733d5bce68938034670e3706"
+  }
+ ]
+}

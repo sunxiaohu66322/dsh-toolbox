@@ -1,0 +1,18 @@
+﻿置信,分数,资产ID,资产名,服务ID,服务名,端口,依据
+high,4,A0007,Hermes WebUI,8648,HermesWebUI(103),8648,资产文字里写着端口 8648；名称重合：hermes
+high,4,A0487,Skill Hub Manager,8096,SkillsManager(103),8096,资产文字里写着端口 8096；名称重合：skill
+high,3,A0296,MCP Bridge (3号Windows),svc-ed2d90bd,工具链状态盘点,9120,资产文字里写着端口 9120
+high,3,A0320,电子资产管理器 v2 (103开发版),svc-77bcd145,File Browser 免登录反代,8090,资产文字里写着端口 8090
+high,3,A0352,Hermes Gateway日志增强,18765,agent-bridge,18765,资产文字里写着端口 18765
+high,3,A0472,任务线整理系统-后台核心,svc-89e21115,ollama 管理面板（本机）,8791,资产文字里写着端口 8791
+high,3,A0473,任务线整理系统-思源笔记看板,svc-89e21115,ollama 管理面板（本机）,8791,资产文字里写着端口 8791
+high,3,A0474,任务线整理系统-架构图可视化,9125,TaskPipeline(103),9125,资产文字里写着端口 9125
+high,3,A0488,Trae CN 反代理服务 (多账号池+哨兵),svc-ed2d90bd,工具链状态盘点,9120,资产文字里写着端口 9120
+high,3,A0488,Trae CN 反代理服务 (多账号池+哨兵),19900,service-19900,19900,资产文字里写着端口 19900
+mid,2,A0087,everything-claude-code,15722,claude-code-direct,15722,名称重合：claude、code
+mid,2,A0130,Ralph for Claude Code,15722,claude-code-direct,15722,名称重合：claude、code
+mid,2,A0235,CLAUDE_CODE_BRIDGE.md,15722,claude-code-direct,15722,名称重合：claude、code
+mid,2,A0236,Claude_Code_技能速查表.md,15722,claude-code-direct,15722,名称重合：claude、code
+mid,2,A0248,Linux_Claude_Code_Fix_Guide.md,15722,claude-code-direct,15722,名称重合：claude、code
+mid,2,A0344,系统健康检查,15727,hermes-watchdog-v3,15727,名称重合：health、hermes
+mid,2,A0344,系统健康检查,8008,xfyun-health-dashboard,8008,名称重合：health、hermes

@@ -1,0 +1,11 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 9180
+  },
+  "sync_token": "<REDACTED>",
+  "public_base_url": "",
+  "domain": "1319766413.lifestyle",
+  "created_at": "2026-10-25T05:07:26",
+  "note": "sync_token 是本机内部上传密钥，绝不写入公开页面/日志/快照"
+}

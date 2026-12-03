@@ -1,0 +1,11 @@
+{
+  "sync": 23800,
+  "last_tunnel_restart": 1795955128,
+  "heal_fails": 0,
+  "tunnel_cleaned": [
+    8480,
+    3048
+  ],
+  "server": 61304,
+  "tunnel": 14084
+}

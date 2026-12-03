@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "说明": "公网前缀注册表。9180 每个请求按 mtime 热读本文件，改完即生效，不需要重启服务。key 就是公网路径前缀：https://<domain>/<key>/ → 127.0.0.1:<port>。优先用 公网发布.py 的 发布/撤销 命令，它会做前缀冲突检测并自测公网。上游只允许回环地址。",
+  "base_domain": "nav.1319766413.lifestyle",
+  "updated_at": "2026-11-29T09:50:06+08:00",
+  "prefixes": {
+    "inkos": {
+      "port": 19185,
+      "upstream_host": "127.0.0.1",
+      "title": "InkOS 系统结构说明书",
+      "notes": "InkOS 1.8.0 定制长篇小说生产系统的完整架构文档：arch.md(架构与扩展点) tree.md(目录树) api.md(接口) docs/(四份方法论) src/(12个源码白名单)。给外部 AI 做架构评审用。 [PJ-11 2026-11-04 撤下：19185 无监听，属死链；静态说明书仍在 default-workspace\\inkos-public\\，需要时拉起 19185 再启用]",
+      "allow_post": false,
+      "created_at": "2026-10-29T00:41:55+08:00",
+      "enabled": false,
+      "llms": "# InkOS 系统结构说明书\n\n这是本机 127.0.0.1:19185 上的服务，经「项目导航」反代在公网前缀 /inkos 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\nInkOS 1.8.0 定制长篇小说生产系统的完整架构文档：arch.md(架构与扩展点) tree.md(目录树) api.md(接口) docs/(四份方法论) src/(12个源码白名单)。给外部 AI 做架构评审用。\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/inkos/\n- 本说明 https://nav.1319766413.lifestyle/inkos/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "aifactory": {
+      "port": 9100,
+      "upstream_host": "127.0.0.1",
+      "title": "AI小说工厂",
+      "notes": "拆书空间/写书空间/润色车间的总控台。含上传台、预处理台、拆书进度台、世界推演、模型管理。数据源：G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\拆书车间\\产出 【PJ-11 数据来源标注：本页 /db 为双数据源 —— 作品与版本管理来自 InkOS 4567 面板(J:\\SimonApp\\AI-Workspace\\InkOS-Test\\books)，数据统计来自 9100 拆书车间\\书库.db(拆书素材索引，非正文库)；两者不是同一套数据。全量只读统一入口见 /aifactory/novel/】",
+      "allow_post": false,
+      "created_at": "2026-10-29T01:20:57+08:00",
+      "enabled": true,
+      "llms": "# AI小说工厂\n\n这是本机 127.0.0.1:9100 上的服务，经「项目导航」反代在公网前缀 /aifactory 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n拆书空间/写书空间/润色车间的总控台。含上传台、预处理台、拆书进度台、世界推演、模型管理。数据源：G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\拆书车间\\产出\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/aifactory/\n- 本说明 https://nav.1319766413.lifestyle/aifactory/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "scene": {
+      "port": 9136,
+      "upstream_host": "127.0.0.1",
+      "title": "场景推理器",
+      "notes": "骨架选择/素材库查询/红线自检/氛围镜。素材库含三本书1908条素材。生产端是9100(aifactory)",
+      "allow_post": false,
+      "created_at": "2026-10-29T01:20:59+08:00",
+      "enabled": true,
+      "llms": "# 场景推理器\n\n这是本机 127.0.0.1:9136 上的服务，经「项目导航」反代在公网前缀 /scene 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n骨架选择/素材库查询/红线自检/氛围镜。素材库含三本书1908条素材。生产端是9100(aifactory)\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/scene/\n- 本说明 https://nav.1319766413.lifestyle/scene/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "write": {
+      "port": 9181,
+      "upstream_host": "127.0.0.1",
+      "title": "写作工作台",
+      "notes": "InkOS 的章节写作控制台（_workshop.py 内嵌前端）。看章节/焦点/状态/验收结果，可触发连写。内核是 InkOS 1.8.0。",
+      "allow_post": false,
+      "created_at": "2026-10-29T01:23:34+08:00",
+      "enabled": true,
+      "llms": "# 写作工作台\n\n这是本机 127.0.0.1:9181 上的服务，经「项目导航」反代在公网前缀 /write 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\nInkOS 的章节写作控制台（_workshop.py 内嵌前端）。看章节/焦点/状态/验收结果，可触发连写。内核是 InkOS 1.8.0。\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/write/\n- 本说明 https://nav.1319766413.lifestyle/write/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "wb": {
+      "port": 19182,
+      "upstream_host": "127.0.0.1",
+      "title": "9181 定制小说生产工作台（新版预览）",
+      "notes": "三栏工作台 · 作品/章节/正文/场景伴读/读者评价/人物卡 | 公网节选版：正文仅前400字",
+      "allow_post": false,
+      "created_at": "2026-10-29T01:43:12+08:00",
+      "enabled": true,
+      "llms": "# 9181 定制小说生产工作台（新版预览）\n\n这是本机 127.0.0.1:19182 上的服务，经「项目导航」反代在公网前缀 /wb 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n三栏工作台 · 作品/章节/正文/场景伴读/读者评价/人物卡 | 公网节选版：正文仅前400字\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/wb/\n- 本说明 https://nav.1319766413.lifestyle/wb/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "inkos-studio": {
+      "port": 4567,
+      "upstream_host": "127.0.0.1",
+      "title": "InkOS Studio · 配模型",
+      "notes": "由浏览器插件发起发布；服务：InkOS Studio · 配模型",
+      "allow_post": false,
+      "created_at": "2026-10-29T13:56:31+08:00",
+      "enabled": true,
+      "llms": "# InkOS Studio · 配模型\n\n这是本机 127.0.0.1:4567 上的服务，经「项目导航」反代在公网前缀 /inkos-studio 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n由浏览器插件发起发布；服务：InkOS Studio · 配模型\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/inkos-studio/\n- 本说明 https://nav.1319766413.lifestyle/inkos-studio/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "proj/douyin-kb": {
+      "port": 19190,
+      "upstream_host": "127.0.0.1",
+      "title": "抖音知识库采集系统 · 项目状态",
+      "notes": "整个项目的实时状态：端口、在线情况、公网入口。不含源码与正文。",
+      "allow_post": false,
+      "created_at": "2026-10-29T13:56:33+08:00",
+      "enabled": true,
+      "llms": "# 抖音知识库采集系统 · 项目状态\n\n这是本机 127.0.0.1:19190 上的服务，经「项目导航」反代在公网前缀 /proj/douyin-kb 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n整个项目的实时状态：端口、在线情况、公网入口。不含源码与正文。\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/proj/douyin-kb/\n- 本说明 https://nav.1319766413.lifestyle/proj/douyin-kb/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "shanghuotai-2": {
+      "port": 9191,
+      "upstream_host": "127.0.0.1",
+      "title": "微信小店·自营上货台",
+      "notes": "上货台 6.0（桌面外壳内的本地服务）",
+      "allow_post": false,
+      "created_at": "2026-10-29T14:48:03+08:00",
+      "enabled": true,
+      "llms": "# 微信小店·自营上货台\n\n这是本机 127.0.0.1:9191 上的服务，经「项目导航」反代在公网前缀 /shanghuotai-2 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n上货台 6.0（桌面外壳内的本地服务）\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/shanghuotai-2/\n- 本说明 https://nav.1319766413.lifestyle/shanghuotai-2/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "p9123": {
+      "port": 9123,
+      "upstream_host": "127.0.0.1",
+      "title": "抖音知识库 · 采集工位",
+      "notes": "由浏览器插件发起发布；服务：抖音知识库 · 采集工位",
+      "allow_post": false,
+      "created_at": "2026-10-29T15:13:05+08:00",
+      "enabled": true,
+      "llms": "# 抖音知识库 · 采集工位\n\n这是本机 127.0.0.1:9123 上的服务，经「项目导航」反代在公网前缀 /p9123 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n由浏览器插件发起发布；服务：抖音知识库 · 采集工位\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/p9123/\n- 本说明 https://nav.1319766413.lifestyle/p9123/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "plotpilot-v4": {
+      "port": 19181,
+      "upstream_host": "127.0.0.1",
+      "title": "墨枢 PlotPilot 网关（V4 工作组 C 组）",
+      "notes": "由浏览器插件发起发布；服务：墨枢 PlotPilot 网关（V4 工作组 C 组）",
+      "allow_post": false,
+      "created_at": "2026-10-29T21:24:38+08:00",
+      "enabled": true,
+      "llms": "# 墨枢 PlotPilot 网关（V4 工作组 C 组）\n\n这是本机 127.0.0.1:19181 上的服务，经「项目导航」反代在公网前缀 /plotpilot-v4 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n由浏览器插件发起发布；服务：墨枢 PlotPilot 网关（V4 工作组 C 组）\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/plotpilot-v4/\n- 本说明 https://nav.1319766413.lifestyle/plotpilot-v4/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "p9110": {
+      "port": 9110,
+      "upstream_host": "127.0.0.1",
+      "title": "总控台 · 影视创作中心（候选预览）",
+      "notes": "由浏览器插件发起发布",
+      "allow_post": false,
+      "created_at": "2026-10-31T03:36:01+08:00",
+      "enabled": true,
+      "llms": "# 总控台 · 影视创作中心（候选预览）\n\n这是本机 127.0.0.1:9110 上的服务，经「项目导航」反代在公网前缀 /p9110 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n由浏览器插件发起发布\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/p9110/\n- 本说明 https://nav.1319766413.lifestyle/p9110/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "reports": {
+      "port": 19195,
+      "upstream_host": "127.0.0.1",
+      "title": "报告站 · 本机调查报告",
+      "notes": "本机 AI 做完调查报告后自动落盘并可公网只读获取。固定入口 /latest.md（最新一篇全文）、/index.md（全量索引）、/r/<slug>.md（单篇原文）。服务：报告站\\服务.py（127.0.0.1:19195）",
+      "allow_post": false,
+      "created_at": "2026-10-31T05:19:45+08:00",
+      "enabled": true,
+      "llms": "# 报告站（Report Hub）\n\n本机调查报告的只读仓库，公网前缀 /reports。\n\n## 固定入口\n\n- https://nav.1319766413.lifestyle/reports/latest.md —— 最新一篇报告全文（含结论）\n- https://nav.1319766413.lifestyle/reports/index.md —— 全量索引\n- https://nav.1319766413.lifestyle/reports/r/<slug>.md —— 单篇原文\n- https://nav.1319766413.lifestyle/reports/ —— 网页列表\n\n## 边界\n\n只读；除 /_refresh 外不接受写请求。新增报告后公网立刻可读（反代不缓存）。\n"
+    },
+    "p9188": {
+      "port": 9188,
+      "upstream_host": "127.0.0.1",
+      "title": "人物数字资产采集台",
+      "notes": "由浏览器插件发起发布；服务：人物数字资产采集台",
+      "allow_post": false,
+      "created_at": "2026-11-01T02:02:38+08:00",
+      "enabled": true,
+      "llms": "# 人物数字资产采集台\n\n这是本机 127.0.0.1:9188 上的服务，经「项目导航」反代在公网前缀 /p9188 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n由浏览器插件发起发布；服务：人物数字资产采集台\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/p9188/\n- 本说明 https://nav.1319766413.lifestyle/p9188/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "pwa-v0": {
+      "port": 9198,
+      "upstream_host": "127.0.0.1",
+      "title": "PWA · 人物创作工作台（隔离原型 v0.1）",
+      "notes": "由浏览器插件发起发布",
+      "allow_post": false,
+      "created_at": "2026-11-01T16:28:27+08:00",
+      "enabled": true,
+      "llms": "# PWA · 人物创作工作台（隔离原型 v0.1）\n\n这是本机 127.0.0.1:9198 上的服务，经「项目导航」反代在公网前缀 /pwa-v0 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n由浏览器插件发起发布\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/pwa-v0/\n- 本说明 https://nav.1319766413.lifestyle/pwa-v0/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "p19301": {
+      "port": 19301,
+      "upstream_host": "127.0.0.1",
+      "title": "模型对话台（模型管理 + 对话测试 · 独立端口）",
+      "notes": "由浏览器插件发起发布；服务：模型对话台（模型管理 + 对话测试 · 独立端口）",
+      "allow_post": false,
+      "created_at": "2026-11-02T22:39:46+08:00",
+      "enabled": true,
+      "llms": "# 模型对话台（模型管理 + 对话测试 · 独立端口）\n\n这是本机 127.0.0.1:19301 上的服务，经「项目导航」反代在公网前缀 /p19301 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n由浏览器插件发起发布；服务：模型对话台（模型管理 + 对话测试 · 独立端口）\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/p19301/\n- 本说明 https://nav.1319766413.lifestyle/p19301/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "p9160": {
+      "port": 9160,
+      "upstream_host": "127.0.0.1",
+      "title": "报税系统",
+      "notes": "由浏览器插件发起发布；服务：报税系统",
+      "allow_post": false,
+      "created_at": "2026-11-03T19:33:29+08:00",
+      "enabled": true,
+      "llms": "# 报税系统\n\n这是本机 127.0.0.1:9160 上的服务，经「项目导航」反代在公网前缀 /p9160 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n由浏览器插件发起发布；服务：报税系统\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/p9160/\n- 本说明 https://nav.1319766413.lifestyle/p9160/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "proj/dsh-navigation": {
+      "port": 19190,
+      "upstream_host": "127.0.0.1",
+      "title": "DSH 项目导航系统 · 项目状态",
+      "notes": "整个项目的实时状态：端口、在线情况、公网入口。不含源码与正文。",
+      "allow_post": false,
+      "created_at": "2026-11-03T19:34:09+08:00",
+      "enabled": true,
+      "llms": "# DSH 项目导航系统 · 项目状态\n\n这是本机 127.0.0.1:19190 上的服务，经「项目导航」反代在公网前缀 /proj/dsh-navigation 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n整个项目的实时状态：端口、在线情况、公网入口。不含源码与正文。\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/proj/dsh-navigation/\n- 本说明 https://nav.1319766413.lifestyle/proj/dsh-navigation/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "aifactory/novel": {
+      "port": 19196,
+      "upstream_host": "127.0.0.1",
+      "title": "小说项目统一只读网关 · PJ-11",
+      "notes": "PJ-11 阶段A：InkOS 正文唯一真源 + 9100 拆书素材索引的只读聚合；需令牌；GET/HEAD only；全量审计",
+      "allow_post": false,
+      "created_at": "2026-11-04T23:45:46+08:00",
+      "enabled": true,
+      "llms": "# 小说项目统一只读网关（PJ-11 阶段 A）\n\n这是本机 127.0.0.1:19196 的只读聚合服务，经「项目导航」反代在公网前缀 /aifactory/novel 下。\n给 ChatGPT / 外部 AI 读取全部小说项目与正式资料；**不提供任何写入能力**。\n\n## 授权\n所有 /api/v1/* 接口必须带令牌（三选一）：\n  ?t=<TOKEN>  ｜  Authorization: Bearer <TOKEN>  ｜  X-Token: <TOKEN>\n令牌只由主人保管，不写进公开页面。无令牌或错令牌返回 401。\n\n## 数据源（严格区分，不得混用）\n  inkos      J:\\SimonApp\\AI-Workspace\\InkOS-Test\\books\\<id>\\   ← 小说正文唯一真源\n  chaishu    拆书车间\\书库.db                                      ← 拆书素材索引，非正文库\n  produce    拆书车间\\产出\\<书名>\\                                 ← 鱼头/脊柱/肋骨/关系轴等\n  workbench  V4-工作组\\C-9181工作台\\data\\                          ← 场景伴读/审核元数据\n9100 的 /db 页是双数据源：作品与版本管理=InkOS 4567 面板，数据统计=9100 书库.db；两者不是同一套数据。\n\n## 接口（全部 GET / HEAD，全部支持分页 page/size）\n  /api/v1/projects                         项目列表（InkOS 7 本 + 拆书 3 本）+ 快照\n  /api/v1/projects/<id>                    项目详情与版本标识\n  /api/v1/projects/<id>/snapshot           项目全量快照（章节/版本/附件）\n  /api/v1/projects/<id>/chapters           章节目录（完整元数据）\n  /api/v1/projects/<id>/chapters/<n>       完整章节正文（非前 400 字，含 char_count/sha256）\n  /api/v1/projects/<id>/characters         人物资料\n  /api/v1/projects/<id>/relations          人物关系\n  /api/v1/projects/<id>/world              世界观/地点/组织/力量体系\n  /api/v1/projects/<id>/plot               剧情、鱼头、脊柱、肋骨、分支\n  /api/v1/projects/<id>/outline            大纲/三时序总表\n  /api/v1/projects/<id>/threads            剧情线\n  /api/v1/projects/<id>/foreshadows        伏笔\n  /api/v1/projects/<id>/states             人物状态\n  /api/v1/projects/<id>/style              文风\n  /api/v1/projects/<id>/brief              创作 brief / 意图\n  /api/v1/projects/<id>/doc/<资料ID>        单份资料全文\n  /api/v1/projects/<id>/assets             视觉资料元数据及附件入口\n  /api/v1/projects/<id>/versions           历史版本\n  /api/v1/projects/<id>/changes?since=...  增量变更（ISO 时间或 epoch 秒）\n  /api/v1/search?q=&project=               跨正文/资料/素材关键词检索\n  /api/v1/sources                          数据来源与口径\n\n## 分页与增量\n  page 从 1 起，size 默认 50、上限 200；响应含 total / has_more / next_cursor。\n  稳定排序，分页无遗漏无重复。since 支持 ISO8601 或 epoch 秒；每个项目带 version 标识。\n\n## 边界\n  GET / HEAD only，其它方法 405；所有请求（含被拒）落审计日志 logs/access-YYYYMMDD.jsonl。\n  不执行 DDL、不打开可写数据库连接、不搬迁/复制/覆盖任何小说正文。\n  前缀内绝对路径会 404，请用相对接口路径。\n"
+    },
+    "wake-bridge-filebrowser": {
+      "port": 9202,
+      "upstream_host": "127.0.0.1",
+      "title": "Wake-Bridge Filebrowser(103)",
+      "notes": "由浏览器插件发起发布；服务：Wake-Bridge Filebrowser(103)",
+      "allow_post": false,
+      "created_at": "2026-11-06T20:55:22+08:00",
+      "enabled": true,
+      "llms": "# Wake-Bridge Filebrowser(103)\n\n这是本机 127.0.0.1:9202 上的服务，经「项目导航」反代在公网前缀 /wake-bridge-filebrowser 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n由浏览器插件发起发布；服务：Wake-Bridge Filebrowser(103)\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/wake-bridge-filebrowser/\n- 本说明 https://nav.1319766413.lifestyle/wake-bridge-filebrowser/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "sht-full": {
+      "port": 19190,
+      "upstream_host": "127.0.0.1",
+      "title": "上货台",
+      "notes": "本项目说明书（架构/目录/端口/扩展点），供外部 AI 读结构。",
+      "allow_post": false,
+      "created_at": "2026-11-09T15:35:25+08:00",
+      "enabled": true,
+      "llms": "# 上货台\n\n这是本机 127.0.0.1:19190 上的服务，经「项目导航」反代在公网前缀 /sht-full 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n本项目说明书（架构/目录/端口/扩展点），供外部 AI 读结构。\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/sht-full/\n- 本说明 https://nav.1319766413.lifestyle/sht-full/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "sht-web": {
+      "port": 9186,
+      "upstream_host": "127.0.0.1",
+      "title": "上货台 Web 诊断台 · 1.0-7.0 数据可核验",
+      "notes": "上货台全序列的 Web 诊断/核对层：①概览 ②数据包 ③商品主图 ④SKU媒体 ⑤下载任务 ⑥对账 ⑦导出 ⑧服务信息，共 8 页签，走同一套 app/bridge.py 后端、实时读 v3.db(111MB/schema300)。/public/* 只读免口令可直接看真数据；/api/* 写操作需口令。桌面 PyQt 12 页签里 3.0精筛/4.0打码/5.0上架 没有网页等价按钮，本层只读为主。",
+      "allow_post": false,
+      "created_at": "2026-11-09T15:41:49+08:00",
+      "enabled": true,
+      "llms": "# 上货台 Web 诊断台 · 1.0-7.0 数据可核验\n\n这是本机 127.0.0.1:9186 上的服务，经「项目导航」反代在公网前缀 /sht-web 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 说明\n\n上货台全序列的 Web 诊断/核对层：①概览 ②数据包 ③商品主图 ④SKU媒体 ⑤下载任务 ⑥对账 ⑦导出 ⑧服务信息，共 8 页签，走同一套 app/bridge.py 后端、实时读 v3.db(111MB/schema300)。/public/* 只读免口令可直接看真数据；/api/* 写操作需口令。桌面 PyQt 12 页签里 3.0精筛/4.0打码/5.0上架 没有网页等价按钮，本层只读为主。\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/sht-web/\n- 本说明 https://nav.1319766413.lifestyle/sht-web/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    },
+    "nanomuse-ai": {
+      "port": 19190,
+      "upstream_host": "127.0.0.1",
+      "title": "nanoMuse 项目总管 · 公网只读概览（脱敏门牌）",
+      "notes": "只读脱敏门牌：仅项目数 / 状态 / 可核验完成率 / 中性下一步。完整工作台仅本机 127.0.0.1:9196 可用。原 9196 全量 /api/* 已从公网撤下（2026-11-11 P0 数据暴露修复）。",
+      "allow_post": false,
+      "created_at": "2026-11-11T00:16:57+08:00",
+      "enabled": true,
+      "llms": "# nanoMuse AI 项目总管 · 公网只读概览（门牌 / 状态页）\n\n这是只读脱敏门牌 / 状态页，不是完整工作台。\n完整 AI 对话与执行仅在本机 http://127.0.0.1:9196/ 可用。\n公网不提供任何写接口，不暴露内部项目目标与阻塞全文、事件、通知、审批详情、聊天与执行接口。\n只接受 GET / HEAD；POST / PUT / PATCH / DELETE 一律被拦。\n"
+    },
+    "nanomuse-readonly": {
+      "port": 19190,
+      "upstream_host": "127.0.0.1",
+      "title": "nanoMuse 项目总管 · 公网只读概览（脱敏门牌）",
+      "notes": "只读脱敏门牌；与 /nanomuse-ai/ 同一份静态快照。",
+      "allow_post": false,
+      "created_at": "2026-11-11T02:41:37+08:00",
+      "enabled": true,
+      "llms": "# nanoMuse AI 项目总管 · 公网只读概览（门牌 / 状态页）\n\n这是只读脱敏门牌 / 状态页，不是完整工作台。\n完整 AI 对话与执行仅在本机 http://127.0.0.1:9196/ 可用。\n公网不提供任何写接口，不暴露内部项目目标与阻塞全文、事件、通知、审批详情、聊天与执行接口。\n只接受 GET / HEAD；POST / PUT / PATCH / DELETE 一律被拦。\n"
+    },
+    "jarvis": {
+      "port": 9137,
+      "upstream_host": "127.0.0.1",
+      "title": "JARVIS · 任务指挥中心",
+      "notes": "",
+      "allow_post": false,
+      "created_at": "2026-11-29T09:50:06+08:00",
+      "enabled": true,
+      "llms": "# JARVIS · 任务指挥中心\n\n这是本机 127.0.0.1:9137 上的服务，经「项目导航」反代在公网前缀 /jarvis 下。\n用途：让人或第三方 AI 直接看真实页面与只读数据，不必靠截图。\n\n## 入口\n\n- 页面   https://nav.1319766413.lifestyle/jarvis/\n- 本说明 https://nav.1319766413.lifestyle/jarvis/llms.txt\n\n## 边界\n\n- 只接受 GET / HEAD；写操作返回 405。\n- 反代层不缓存，改本机文件即刻生效。\n"
+    }
+  }
+}

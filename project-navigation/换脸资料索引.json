@@ -1,0 +1,447 @@
+{
+ "project_id": "p-821a9073",
+ "base": "https://nav.1319766413.lifestyle",
+ "documents": [
+  {
+   "name": "项目控制文档",
+   "file": "项目控制文档.md",
+   "document_id": "d014f69685d1ac66",
+   "version": 3,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/d014f69685d1ac66/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/d014f69685d1ac66",
+   "download": "https://nav.1319766413.lifestyle/download/d014f69685d1ac66"
+  },
+  {
+   "name": "C1 人工审核入口与使用说明（30 组，8191）",
+   "file": "C1_人工审核入口与使用说明.md",
+   "document_id": "0286feaf61163596",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/0286feaf61163596/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/0286feaf61163596",
+   "download": "https://nav.1319766413.lifestyle/download/0286feaf61163596"
+  },
+  {
+   "name": "V35.2 30 组人工审核操作说明",
+   "file": "V35.2_审核说明_30组.md",
+   "document_id": "461d1d9142f2c561",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/461d1d9142f2c561/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/461d1d9142f2c561",
+   "download": "https://nav.1319766413.lifestyle/download/461d1d9142f2c561"
+  },
+  {
+   "name": "V35 阶段0 真实基线",
+   "file": "V35_阶段0_真实基线.md",
+   "document_id": "27280899ecef9ed1",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/27280899ecef9ed1/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/27280899ecef9ed1",
+   "download": "https://nav.1319766413.lifestyle/download/27280899ecef9ed1"
+  },
+  {
+   "name": "V35.2 资产引用与重复治理 + 真实覆盖率",
+   "file": "V35.2_资产治理与覆盖率报告.md",
+   "document_id": "c12e887fe7e5d5ac",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/c12e887fe7e5d5ac/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/c12e887fe7e5d5ac",
+   "download": "https://nav.1319766413.lifestyle/download/c12e887fe7e5d5ac"
+  },
+  {
+   "name": "V35.3 阶段证据摘要（数字直接取自产物 JSON）",
+   "file": "V35.3_阶段证据摘要.md",
+   "document_id": "6afc5299e698e81e",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/6afc5299e698e81e/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/6afc5299e698e81e",
+   "download": "https://nav.1319766413.lifestyle/download/6afc5299e698e81e"
+  },
+  {
+   "name": "V35 生产变更包 A/B/C/D 与回滚",
+   "file": "V35_生产变更包_逐项说明与回滚.md",
+   "document_id": "6f3b264c91ec6c9f",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/6f3b264c91ec6c9f/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/6f3b264c91ec6c9f",
+   "download": "https://nav.1319766413.lifestyle/download/6f3b264c91ec6c9f"
+  },
+  {
+   "name": "V35.2 资产选择闭环设计（影子层）",
+   "file": "V35.2_资产选择闭环设计.md",
+   "document_id": "d64a2321bc7145c9",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/d64a2321bc7145c9/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/d64a2321bc7145c9",
+   "download": "https://nav.1319766413.lifestyle/download/d64a2321bc7145c9"
+  },
+  {
+   "name": "V35.3 裁剪命名契约 + 资产选择契约 + 生产接入差异",
+   "file": "V35.3_裁剪命名与选图契约.md",
+   "document_id": "bc96458ea5bc9b01",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/bc96458ea5bc9b01/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/bc96458ea5bc9b01",
+   "download": "https://nav.1319766413.lifestyle/download/bc96458ea5bc9b01"
+  },
+  {
+   "name": "V35 预检与追溯契约",
+   "file": "V35_预检与追溯契约.md",
+   "document_id": "520761e95ef1b870",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/520761e95ef1b870/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/520761e95ef1b870",
+   "download": "https://nav.1319766413.lifestyle/download/520761e95ef1b870"
+  },
+  {
+   "name": "换脸服务主程序（部署后快照）",
+   "file": "HuanlianService_部署后.py",
+   "document_id": "a6f45d77549d469b",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/a6f45d77549d469b/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/a6f45d77549d469b",
+   "download": "https://nav.1319766413.lifestyle/download/a6f45d77549d469b"
+  },
+  {
+   "name": "C1 复核脚本（旧映射30/30全落·几何姿态分离对照，只读）",
+   "file": "c1_analysis.py",
+   "document_id": "49757e743f7ee241",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/49757e743f7ee241/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/49757e743f7ee241",
+   "download": "https://nav.1319766413.lifestyle/download/49757e743f7ee241"
+  },
+  {
+   "name": "C1 审核页真浏览器检查（图片/卡片/报错）",
+   "file": "c1_page_check.mjs",
+   "document_id": "c2d83162894a18f9",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/c2d83162894a18f9/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/c2d83162894a18f9",
+   "download": "https://nav.1319766413.lifestyle/download/c2d83162894a18f9"
+  },
+  {
+   "name": "C1 审核页控件核对（备注框/四按钮/技术细节）",
+   "file": "c1_page_controls.mjs",
+   "document_id": "3fc20516b030a128",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/3fc20516b030a128/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/3fc20516b030a128",
+   "download": "https://nav.1319766413.lifestyle/download/3fc20516b030a128"
+  },
+  {
+   "name": "校准脚本（按参考图内容分组 + 留一组验证）",
+   "file": "calibrate_review_分组校准版.py",
+   "document_id": "7a2654072b4c212f",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/7a2654072b4c212f/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/7a2654072b4c212f",
+   "download": "https://nav.1319766413.lifestyle/download/7a2654072b4c212f"
+  },
+  {
+   "name": "V35 联合回归（真实数据）",
+   "file": "joint_regression.py",
+   "document_id": "7f62beabdfcacd4e",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/7f62beabdfcacd4e/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/7f62beabdfcacd4e",
+   "download": "https://nav.1319766413.lifestyle/download/7f62beabdfcacd4e"
+  },
+  {
+   "name": "审核服务（部署后快照）",
+   "file": "pair_review_server_部署后.py",
+   "document_id": "a66d9dce415cbe5a",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/a66d9dce415cbe5a/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/a66d9dce415cbe5a",
+   "download": "https://nav.1319766413.lifestyle/download/a66d9dce415cbe5a"
+  },
+  {
+   "name": "补丁A 审核服务生命周期日志",
+   "file": "patch_A_log.py",
+   "document_id": "936495f4ecc0a195",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/936495f4ecc0a195/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/936495f4ecc0a195",
+   "download": "https://nav.1319766413.lifestyle/download/936495f4ecc0a195"
+  },
+  {
+   "name": "补丁B 换脸任务资产追溯",
+   "file": "patch_B_trace.py",
+   "document_id": "4b157c46f5e7cf3c",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/4b157c46f5e7cf3c/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/4b157c46f5e7cf3c",
+   "download": "https://nav.1319766413.lifestyle/download/4b157c46f5e7cf3c"
+  },
+  {
+   "name": "补丁C 8189 预检路由",
+   "file": "patch_C_route.py",
+   "document_id": "aadce7947e6d8573",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/aadce7947e6d8573/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/aadce7947e6d8573",
+   "download": "https://nav.1319766413.lifestyle/download/aadce7947e6d8573"
+  },
+  {
+   "name": "补丁D 任务列表追溯徽章",
+   "file": "patch_D_ui.py",
+   "document_id": "18c3217872973f82",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/18c3217872973f82/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/18c3217872973f82",
+   "download": "https://nav.1319766413.lifestyle/download/18c3217872973f82"
+  },
+  {
+   "name": "裁剪命名生产补丁（check/apply/revert，未应用）",
+   "file": "patch_crop_naming.py",
+   "document_id": "a8f0f1c3e0ee9279",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/a8f0f1c3e0ee9279/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/a8f0f1c3e0ee9279",
+   "download": "https://nav.1319766413.lifestyle/download/a8f0f1c3e0ee9279"
+  },
+  {
+   "name": "预检 HTTP 层（route_precheck）",
+   "file": "route_precheck.py",
+   "document_id": "f78c607a4d63e243",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/f78c607a4d63e243/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/f78c607a4d63e243",
+   "download": "https://nav.1319766413.lifestyle/download/f78c607a4d63e243"
+  },
+  {
+   "name": "V35 联合测试（85 项）",
+   "file": "test_v35.py",
+   "document_id": "1e0fd97d05ac049e",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/1e0fd97d05ac049e/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/1e0fd97d05ac049e",
+   "download": "https://nav.1319766413.lifestyle/download/1e0fd97d05ac049e"
+  },
+  {
+   "name": "V35.2 自检回归（51 项）",
+   "file": "test_v352.py",
+   "document_id": "8138e7d39d212730",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/8138e7d39d212730/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/8138e7d39d212730",
+   "download": "https://nav.1319766413.lifestyle/download/8138e7d39d212730"
+  },
+  {
+   "name": "V35.4 自检回归（84 项）",
+   "file": "test_v353.py",
+   "document_id": "55cb23f9857dd850",
+   "version": 2,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/55cb23f9857dd850/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/55cb23f9857dd850",
+   "download": "https://nav.1319766413.lifestyle/download/55cb23f9857dd850"
+  },
+  {
+   "name": "追溯对象纯逻辑（trace_fields）",
+   "file": "trace_fields.py",
+   "document_id": "fe8bcf6f284c6491",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/fe8bcf6f284c6491/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/fe8bcf6f284c6491",
+   "download": "https://nav.1319766413.lifestyle/download/fe8bcf6f284c6491"
+  },
+  {
+   "name": "八项覆盖率重算（幂等）",
+   "file": "v352_coverage.py",
+   "document_id": "2a9a5baa153ed0de",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/2a9a5baa153ed0de/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/2a9a5baa153ed0de",
+   "download": "https://nav.1319766413.lifestyle/download/2a9a5baa153ed0de"
+  },
+  {
+   "name": "裁剪图治理分析",
+   "file": "v352_crop.py",
+   "document_id": "33361aedb5eeae9f",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/33361aedb5eeae9f/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/33361aedb5eeae9f",
+   "download": "https://nav.1319766413.lifestyle/download/33361aedb5eeae9f"
+  },
+  {
+   "name": "重复四类核验（1540 组逐文件重算 SHA-256）",
+   "file": "v352_dup_verify.py",
+   "document_id": "c1db3e1326f7f1dd",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/c1db3e1326f7f1dd/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/c1db3e1326f7f1dd",
+   "download": "https://nav.1319766413.lifestyle/download/c1db3e1326f7f1dd"
+  },
+  {
+   "name": "真实换脸验收准备（只读备料）",
+   "file": "v353_acceptance_prep.py",
+   "document_id": "b7a6c432b5d1c96e",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/b7a6c432b5d1c96e/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/b7a6c432b5d1c96e",
+   "download": "https://nav.1319766413.lifestyle/download/b7a6c432b5d1c96e"
+  },
+  {
+   "name": "真样本覆盖实验（14 项 + 并发锁）",
+   "file": "v353_collision_test.py",
+   "document_id": "2bab9ac017522acc",
+   "version": 2,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/2bab9ac017522acc/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/2bab9ac017522acc",
+   "download": "https://nav.1319766413.lifestyle/download/2bab9ac017522acc"
+  },
+  {
+   "name": "裁剪内容寻址命名 + 完整记录 + 历史三级分类",
+   "file": "v353_cropgen.py",
+   "document_id": "38ccbd1298594012",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/38ccbd1298594012/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/38ccbd1298594012",
+   "download": "https://nav.1319766413.lifestyle/download/38ccbd1298594012"
+  },
+  {
+   "name": "影子库归属补全（157 组逐条查证据）",
+   "file": "v353_scope_fill.py",
+   "document_id": "de8e2ab47f5c0b03",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/de8e2ab47f5c0b03/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/de8e2ab47f5c0b03",
+   "download": "https://nav.1319766413.lifestyle/download/de8e2ab47f5c0b03"
+  },
+  {
+   "name": "资产选择与任务追溯（含换脸请求构造与 legacy 核对）",
+   "file": "v353_select_asset.py",
+   "document_id": "5b188506f8ab6a34",
+   "version": 2,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/5b188506f8ab6a34/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/5b188506f8ab6a34",
+   "download": "https://nav.1319766413.lifestyle/download/5b188506f8ab6a34"
+  },
+  {
+   "name": "校准就绪度（只读，列出缺口）",
+   "file": "v354_calib_readiness.py",
+   "document_id": "2a460d16e889b199",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/2a460d16e889b199/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/2a460d16e889b199",
+   "download": "https://nav.1319766413.lifestyle/download/2a460d16e889b199"
+  },
+  {
+   "name": "历史裁剪四态治理 + 隔离重算",
+   "file": "v354_crop_governance.py",
+   "document_id": "f48abe75d8d322a3",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/f48abe75d8d322a3/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/f48abe75d8d322a3",
+   "download": "https://nav.1319766413.lifestyle/download/f48abe75d8d322a3"
+  },
+  {
+   "name": "重复文件逐行审计（3114 文件全量复核）",
+   "file": "v354_dup_governance.py",
+   "document_id": "a78810fc1a8d4d51",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/a78810fc1a8d4d51/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/a78810fc1a8d4d51",
+   "download": "https://nav.1319766413.lifestyle/download/a78810fc1a8d4d51"
+  },
+  {
+   "name": "真实换脸验收准备（不启动 8188）",
+   "file": "v354_swap_acceptance.py",
+   "document_id": "0d7f1e1e35c98187",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/0d7f1e1e35c98187/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/0d7f1e1e35c98187",
+   "download": "https://nav.1319766413.lifestyle/download/0d7f1e1e35c98187"
+  },
+  {
+   "name": "V35.1 本轮 DSH 回答归档",
+   "file": "V35.1_本轮回答归档.md",
+   "document_id": "0853d71742944042",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/0853d71742944042/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/0853d71742944042",
+   "download": "https://nav.1319766413.lifestyle/download/0853d71742944042"
+  },
+  {
+   "name": "V35.2 本轮 DSH 回答归档",
+   "file": "V35.2_本轮回答归档.md",
+   "document_id": "5fbcc51ea9bd8524",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/5fbcc51ea9bd8524/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/5fbcc51ea9bd8524",
+   "download": "https://nav.1319766413.lifestyle/download/5fbcc51ea9bd8524"
+  },
+  {
+   "name": "V35.3 本轮 DSH 回答归档",
+   "file": "V35.3_本轮回答归档.md",
+   "document_id": "93d545d503ef4e8f",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/93d545d503ef4e8f/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/93d545d503ef4e8f",
+   "download": "https://nav.1319766413.lifestyle/download/93d545d503ef4e8f"
+  },
+  {
+   "name": "V35 本轮 DSH 回答归档",
+   "file": "V35_本轮回答归档.md",
+   "document_id": "ccc7946c5ee1b96d",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/ccc7946c5ee1b96d/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/ccc7946c5ee1b96d",
+   "download": "https://nav.1319766413.lifestyle/download/ccc7946c5ee1b96d"
+  },
+  {
+   "name": "C1 阶段验收记录（校准前置/页面与通道实测/新旧映射对比）",
+   "file": "C1_阶段验收.md",
+   "document_id": "6bb58a6fefb00509",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/6bb58a6fefb00509/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/6bb58a6fefb00509",
+   "download": "https://nav.1319766413.lifestyle/download/6bb58a6fefb00509"
+  },
+  {
+   "name": "V35.1 生产部署与验收报告（A/B+D/C 三批已上线）",
+   "file": "V35.1_生产部署与验收报告.md",
+   "document_id": "e82e39944d28df34",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/e82e39944d28df34/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/e82e39944d28df34",
+   "download": "https://nav.1319766413.lifestyle/download/e82e39944d28df34"
+  },
+  {
+   "name": "V35.2 阶段验收总报告（校准准备/资产治理/换脸闭环）",
+   "file": "V35.2_阶段验收总报告.md",
+   "document_id": "982d31b1a842a31e",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/982d31b1a842a31e/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/982d31b1a842a31e",
+   "download": "https://nav.1319766413.lifestyle/download/982d31b1a842a31e"
+  },
+  {
+   "name": "V35.3 阶段验收总报告（校准分组/归属补全/裁剪命名/选图原型）",
+   "file": "V35.3_阶段验收总报告.md",
+   "document_id": "a16151c5e4e46655",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/a16151c5e4e46655/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/a16151c5e4e46655",
+   "download": "https://nav.1319766413.lifestyle/download/a16151c5e4e46655"
+  },
+  {
+   "name": "V35.4 阶段验收总报告（裁剪治理/校准/追溯/重复治理/换脸准备）",
+   "file": "V35.4_阶段验收总报告.md",
+   "document_id": "04a248b592cec979",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/04a248b592cec979/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/04a248b592cec979",
+   "download": "https://nav.1319766413.lifestyle/download/04a248b592cec979"
+  },
+  {
+   "name": "V35 联合生产闭环验收报告",
+   "file": "V35_联合生产闭环验收报告.md",
+   "document_id": "951215b66b500fc3",
+   "version": 1,
+   "text": "https://nav.1319766413.lifestyle/api/public/docs/951215b66b500fc3/text",
+   "raw": "https://nav.1319766413.lifestyle/raw/951215b66b500fc3",
+   "download": "https://nav.1319766413.lifestyle/download/951215b66b500fc3"
+  }
+ ]
+}

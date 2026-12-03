@@ -1,0 +1,54 @@
+{
+  "projects": [
+    {
+      "id": "p-b0e5dcc0",
+      "name": "DSH 项目导航系统",
+      "slug": "dsh-navigation",
+      "goal_version": "v2",
+      "roadmap_version": "v2",
+      "revision": 45,
+      "overall": 97.7,
+      "current_stage": 2,
+      "updated_at": "2026-10-31T22:43:59",
+      "last_verified_at": "2026-10-25T17:10:18"
+    },
+    {
+      "id": "p-0a83efab",
+      "name": "抖音知识库采集系统",
+      "slug": "douyin-kb",
+      "goal_version": "v2",
+      "roadmap_version": "v3",
+      "revision": 15,
+      "overall": 48.46,
+      "current_stage": 3,
+      "updated_at": "2026-10-25T17:45:47",
+      "last_verified_at": "2026-10-25T17:43:00"
+    },
+    {
+      "id": "p-821a9073",
+      "name": "换脸与人脸资产系统",
+      "slug": "faceswap",
+      "goal_version": "v2",
+      "roadmap_version": "v2",
+      "revision": 5,
+      "overall": 0.0,
+      "current_stage": 0,
+      "updated_at": "2026-10-25T06:22:29",
+      "last_verified_at": ""
+    },
+    {
+      "id": "p-007c76a0",
+      "name": "上货台",
+      "slug": "shanghuotai",
+      "goal_version": "v2",
+      "roadmap_version": "v2",
+      "revision": 5,
+      "overall": 59.72,
+      "current_stage": 3,
+      "updated_at": "2026-10-25T06:06:23",
+      "last_verified_at": "2026-10-25T06:06:22"
+    }
+  ],
+  "count": 4,
+  "updated_at": "2026-10-31T22:44:00"
+}

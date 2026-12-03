@@ -1,0 +1,3886 @@
+{
+ "generated_at": "2026-11-30T16:36:01",
+ "repo": "dsh-local-service-center",
+ "file_count": 553,
+ "total_bytes": 2326578,
+ "skipped_reparse_points": [
+  {
+   "path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\项目导航\\web\\node_modules",
+   "note": "重解析点，未跟随"
+  }
+ ],
+ "errors": [],
+ "files": [
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/assets.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\assets.py",
+   "bytes": 12700,
+   "sha256": "4141765173e423b0c6a3c2af1eae0c6f6a9947081c7b7e93f7b672a00f6669c7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/control.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\control.py",
+   "bytes": 41067,
+   "sha256": "2b578f9e4e634a2a33d3f533b363764b38ce3dcb05ce11c57ca9318ef1f3d80a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/domains.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\domains.py",
+   "bytes": 33666,
+   "sha256": "2504d22649dfa70304ac59642d66d6f86e54a8d7f94268e7cc1f2932b9226db8"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/doorplate.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\doorplate.py",
+   "bytes": 17696,
+   "sha256": "c80dc155c5885996c67bd126c094ba1574b30246b3dc92db82ac84d400a12c4b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/dshwatch.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\dshwatch.py",
+   "bytes": 28423,
+   "sha256": "954c1eace817433ae2185eb7e4a364a88ab1e60a07a27ac6d4111d3d0ce8366b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/nowin.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\nowin.py",
+   "bytes": 20954,
+   "sha256": "3e4e8769c0a950f8a412ece33339d428136d7d91fd90318a2b8c8b75f645d9b1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/paths.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\paths.py",
+   "bytes": 2128,
+   "sha256": "4adf7ab1c671a8930f0aaa8c2208c90fd8c6c6da7b178548e9e23800e94e410f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ports.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ports.py",
+   "bytes": 6004,
+   "sha256": "69876b23c2721be1e7d6bdacd6a2ca58b28c4965d4ce0c9a40978b5efecb7738"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/scanner.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\scanner.py",
+   "bytes": 18087,
+   "sha256": "72987f2ec69d87fa442b51d687c0ebea2ac56b1c81ae07f20364b75098eff205"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/selftest.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\selftest.py",
+   "bytes": 8086,
+   "sha256": "eacaa524789af19c858b422445fbb74f090e3c2f71e84f531bc05b6575a98a34"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/store.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\store.py",
+   "bytes": 12782,
+   "sha256": "dd5be246387c232eac4c59fab373ff418cdd311b1b35df081c7b1fa7e324a233"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/svcmap.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\svcmap.py",
+   "bytes": 14050,
+   "sha256": "362fe675b49db93b0248c2c5a6479c14421f0b135f30fff2c984801db54cc8c7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/__init__.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\__init__.py",
+   "bytes": 102,
+   "sha256": "e8d1ab536d5018bb8b07d1fdc4d8fcedce234e6710ad004cd68b2ecac76cea7c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/asset_page.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\asset_page.py",
+   "bytes": 20623,
+   "sha256": "a6e2b735d67241e8e785c760e2dce76c6078bae5ce3bc6324b2c62252e515d91"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/dialogs.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\dialogs.py",
+   "bytes": 29859,
+   "sha256": "118def39e882d1781735223edca405b96f6904c303d9712828f6053f14abecbe"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/domains_page.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\domains_page.py",
+   "bytes": 18883,
+   "sha256": "5e6721384f9c8cd8b52f0dd786547fdef4e7aadda8a4facdc7a2fb68f942af50"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/github_page.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\github_page.py",
+   "bytes": 21912,
+   "sha256": "e7227f08132c79b79a0f5590b88584e1c4862b71f3b1f5c89175e5b6c9b349ea"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/icon.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\icon.py",
+   "bytes": 2718,
+   "sha256": "e6556932c337ebf06a3df80557887713f058aaacb8417296c5bf1e5bfff2297d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/main_window.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\main_window.py",
+   "bytes": 88799,
+   "sha256": "c92728d4350ba30f27da635904a2f3f2ade5697279b019efe6c685d6ccd5b5fd"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/notify_page.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\notify_page.py",
+   "bytes": 12197,
+   "sha256": "7f41e7ccaf6362679207b2388bcf2ecd0d4e9af23b5c55f704e05073437bd3ce"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/nowin_page.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\nowin_page.py",
+   "bytes": 15434,
+   "sha256": "e51b6dbd3504f38d44322d64ac0d18581d419ade55f30c9b44da4b4880ef97bc"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/ports_page.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\ports_page.py",
+   "bytes": 10653,
+   "sha256": "ac0f834bb19056e2d7086f11b965d31ef39157482cbdb84e1d62ed5fe2d177cf"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/theme.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\theme.py",
+   "bytes": 5421,
+   "sha256": "83c28e7715898f6db15ba0653dc08a07ee3b17f933a284fe7a4fc012d07da6a9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/watch_page.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\watch_page.py",
+   "bytes": 14720,
+   "sha256": "200d2e04d3ebe44b096a73ff67d1b4e433dba43424f63b8226a35425f57bacc0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/widgets.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\widgets.py",
+   "bytes": 13306,
+   "sha256": "f50a594b1c11358e6bf039d68b2094c7a9b8c2625e88a40d351406670618b6df"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "app/ui/__init__.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\app\\ui\\__init__.py",
+   "bytes": 19,
+   "sha256": "444c712fb4390f3f1e32dac11182db64a18e530e4d8d0694811bff1817a02909"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "run.pyw",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\run.pyw",
+   "bytes": 6207,
+   "sha256": "998311b580a5e20d4c3d071ebf91a65564429a916f1a9e7028c7f77ecdb61ad7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "每日刷新.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\每日刷新.py",
+   "bytes": 10239,
+   "sha256": "51b1122bad1b076a44701a81cb9dc500e29ebad7d5bd2df5ee3fbbe84ed82ab6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "巡检无窗.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\巡检无窗.py",
+   "bytes": 2728,
+   "sha256": "670c988e1ab29a72f1810efc384cdcb0c09df16701e77eec47fe232b7bc2cf80"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "seed_registry.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\seed_registry.py",
+   "bytes": 5301,
+   "sha256": "9c3c2ae81c3813dabb59ab080912a84b3e06a747cdbd8e70bf0b05ebc30043a6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "tests_selftest.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\tests_selftest.py",
+   "bytes": 13369,
+   "sha256": "a990bb9b22f5b73da5f5ed115f21f76b009fba78ab6399eb1da39d601210d6ce"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "本地服务控制中心.spec",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\本地服务控制中心.spec",
+   "bytes": 818,
+   "sha256": "20e1c1ddd1a806d084c3331da3ef30227d709d585716ac89de32dc04acba72ad"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "说明.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\说明.md",
+   "bytes": 16879,
+   "sha256": "76fd3096b43a18102b58b7c8e61447b3ee5ab92730733f0367cf60e9ba28df0a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "台账刷新说明.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\台账刷新说明.md",
+   "bytes": 6586,
+   "sha256": "7864ccb65320349ce0c6fb742582a2978499f265293902bd5364f41a700aa081"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "界面截图-总览.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\界面截图-总览.png",
+   "bytes": 57926,
+   "sha256": "85f6774770218bfbc2f0c308ecb288f85ffa5dec883aa1a95a86f406af5ccf6c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_diag_map.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_diag_map.py",
+   "bytes": 2415,
+   "sha256": "643da536b081706212833094ba3f019805336a8e80e28395245a465c1eff07db"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_fix8765.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_fix8765.py",
+   "bytes": 783,
+   "sha256": "c0dd8126c01a5d31865f7d52a6ae49dc7ea84e7e356372fe0bec7e165a7b0042"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_probe_dump.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_probe_dump.py",
+   "bytes": 2303,
+   "sha256": "cd1c5b2af56f5eac2a104b24785bf7ce3d81252b86b24ae09f69573bf0530ea9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_probe_map.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_probe_map.py",
+   "bytes": 4163,
+   "sha256": "89f59c102041e1f3bc64209d0946a0192e679bf19206de05b6523f602d9a3b45"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_verify.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_verify.py",
+   "bytes": 1209,
+   "sha256": "6b6440c6fed4d1fbe419acf3122d6802abeb5d246598f6867529800079c240c1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_体检_域名冲突.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_体检_域名冲突.py",
+   "bytes": 1669,
+   "sha256": "a5bdadc3686f0537b525a265dce35bac06c9457b830ed1ad9f02607f84e5b208"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_修门牌_9222_9123.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_修门牌_9222_9123.py",
+   "bytes": 4249,
+   "sha256": "7ad907b2c4b75a2d19c7ca5acd5b26bcc3a09281989b0f4c847627a74e84d67e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_刷新台账.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_刷新台账.py",
+   "bytes": 44856,
+   "sha256": "0b134331a8f091063f176c8a17b3b5b82b8e4062425362e6c61f0a4d94494fee"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_建映射.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_建映射.py",
+   "bytes": 4719,
+   "sha256": "257051759fc14cf2bdd54dce2fd26ec28a949dcdb71b27378d3c8db12872eebc"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_批量登记.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_批量登记.py",
+   "bytes": 14289,
+   "sha256": "e5ab6fe71cebff1a40cb6a7b3a94dcca9bb2d38eaed96a79568e5b131ad6959e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_抓闪窗.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_抓闪窗.py",
+   "bytes": 2433,
+   "sha256": "66b24f164044015202452eba6aee92a885e8cd7b593502484c910ba7d44ff454"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_查_端口台账.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_查_端口台账.py",
+   "bytes": 2697,
+   "sha256": "ca62e873fe9e977dbb271aef048a721752985e36ba96630bf2013bb9b2ccd07d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_查_能力清单.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_查_能力清单.py",
+   "bytes": 4078,
+   "sha256": "f495b1ddbef1458f6dbd7d41f717b5ef0e10b155ad3a26d860a4f00e812de2ac"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_检查端口证据.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_检查端口证据.py",
+   "bytes": 980,
+   "sha256": "0aa5e946c17fc4c8a188ecd429476fa4bd30617ede5e4e43b45a389b3a2a3e1b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_清icu域名.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_清icu域名.py",
+   "bytes": 1288,
+   "sha256": "e2ce711f56fdc4263b707b36d58dcee944fa3db06a9cabd6078816d4433804d1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_渲染_域名页.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_渲染_域名页.py",
+   "bytes": 2206,
+   "sha256": "bf10523aa9c76a11284fc6ac77968a6ee6de6ae61d1dafe6566be737667ae91e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_验_公网域名页.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_验_公网域名页.py",
+   "bytes": 3216,
+   "sha256": "29acccd858677e8edbce26caba86472759024b065a49e32bf4d5477a9783cc7c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_验_域名中心.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_验_域名中心.py",
+   "bytes": 7509,
+   "sha256": "3d9c0319d62a57fdfb7d633156c81102dd3d198a910bff56633879a7fef005eb"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_验_资产台账.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_验_资产台账.py",
+   "bytes": 5182,
+   "sha256": "79b93e848c01a1a831750a78a72b8190d3bb4a25f8a24657d63df37865e60bf5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "_验证_通知开关页.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\_验证_通知开关页.py",
+   "bytes": 1704,
+   "sha256": "6a27edb43677ed37ef0677305e04ff20677291d11528770518f246969d5067bc"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "docs/GitHub上传管理页-交付说明-20261114.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\docs\\GitHub上传管理页-交付说明-20261114.md",
+   "bytes": 4343,
+   "sha256": "7e26123d59767bb3b1e4805d10fd985e2a90975ecead92293a0fa79fb95e6c7e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "docs/启动项无窗规范.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\docs\\启动项无窗规范.md",
+   "bytes": 4186,
+   "sha256": "d3a2365e0ecf18ce251f0fb1d5b126f42763ea1281c25f4b54efb0dae870a825"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "docs/第一轮-域名中心与现状核查.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\docs\\第一轮-域名中心与现状核查.md",
+   "bytes": 19323,
+   "sha256": "f0853933c42cec815733980e22867715c9e5d544cdd3ef13c47367522a6f0745"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "docs/资产-服务对照表.csv",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\docs\\资产-服务对照表.csv",
+   "bytes": 1967,
+   "sha256": "529c180e26397cf377f6c5ad17889ba781d6d19ef21293b0db6dbd1fe72125aa"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "docs/资产-服务对照表.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\docs\\资产-服务对照表.md",
+   "bytes": 9073,
+   "sha256": "4cef35ed02ff608b18a45b689c3c58abde1ace53d6206fda64905a5f3380f845"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/app.ico",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\app.ico",
+   "bytes": 9549,
+   "sha256": "9a07cf8c7034f11a88e6740d45914448a14a8926b70a4d9bdc2615b6d3349bce"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/app.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\app.png",
+   "bytes": 9527,
+   "sha256": "5ee53204965f41e4902ef555222e37c6794cf9a502e59d3e7402ec45566c1876"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/discovered_meta.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\discovered_meta.json",
+   "bytes": 83347,
+   "sha256": "9e95f201a96c4cad10fd31b9dce62708a5c2796f2a304277f12d4db633f92058"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/domains.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\domains.json",
+   "bytes": 75177,
+   "sha256": "e73825edc34d02368dcc6b3396c2689f391e7aff9bf86e762184bf35d570aafe"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/ports_reserved.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\ports_reserved.json",
+   "bytes": 19,
+   "sha256": "c917adfea11bdc1cd40fc9f97949923a2398cbe72d87cc4bdf3cc5f473af8eb0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/runtime.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\runtime.json",
+   "bytes": 22270,
+   "sha256": "5683aa106637867515d2c26b61e4ec5d91ef7b25d3a68b05566bb293be5d671d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/selftest-result.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\selftest-result.txt",
+   "bytes": 1540,
+   "sha256": "4af353865f11d97ddded9b92286f6e29fe09e23660d085109ac3143b011a5b1c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/selftest-src.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\selftest-src.txt",
+   "bytes": 698,
+   "sha256": "4646a91f66d71983cb0b2826625d7cc59f2eba223dd604a2f2f74ca0b8643307"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/services.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\services.json",
+   "bytes": 474387,
+   "sha256": "122b1cf41e039d6a28de385a9fdf128f2d6905f189537f8023561a8abf7e91ec"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/settings.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\settings.json",
+   "bytes": 364,
+   "sha256": "3270026252c67a8c5e79b53f22c9490eae2f7d8e495848448315f2863f5d4b1d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/台账体检报告.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\台账体检报告.md",
+   "bytes": 3279,
+   "sha256": "db0b9fd27c006015ea2fb8aa87a519bb170fb5c84a9809fac177715371854f34"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/端口占用台账.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\端口占用台账.json",
+   "bytes": 177581,
+   "sha256": "c0fb1787f9dea40c0f3ddfc73dd01bf5d9f18a10b9c772408782fe9b82a1fe59"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/assets.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\assets.json",
+   "bytes": 159940,
+   "sha256": "b880bda782c13874c9b49a032ca590d2195f19c95a2644759d03f987b6ece966"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/pathstate.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\pathstate.json",
+   "bytes": 16400,
+   "sha256": "30eb5611370cd547b1ca720f4724bdd762029b8d068aaa359c4f3768bba8469b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/svc_map.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\svc_map.json",
+   "bytes": 157576,
+   "sha256": "768a6ecf5ba0660f5459c797cbeaa516a9828d90a0a67d551d33b10416922cb1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0002.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0002.md",
+   "bytes": 1065,
+   "sha256": "cac75283de4ca7be86d12bb22a306e6a8c649c1e9a9cf691d329b2726a1a8bbf"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0006.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0006.md",
+   "bytes": 199,
+   "sha256": "2215357dd99a564837c7be5be1e62e896b861e7f09fbeca824b95728642e2f0a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0007.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0007.md",
+   "bytes": 203,
+   "sha256": "33f332f504269b646f60fdc5494ba665b906e15d7b4ec3315543572026c92184"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0008.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0008.md",
+   "bytes": 205,
+   "sha256": "8d381eb3021c54a90bfc9ec267ec3fdab7a80b30b82b9e53d07482e803f8ae54"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0009.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0009.md",
+   "bytes": 191,
+   "sha256": "0610fba80c9896b115b5656bbe5c2eda3f1e18b5ad4cd6b0872c09dd7094c6dd"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0010.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0010.md",
+   "bytes": 199,
+   "sha256": "3c46d434fbb829f36c39690f22caba20694460d461a4841c090570bb47de0460"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0011.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0011.md",
+   "bytes": 213,
+   "sha256": "aa94c54a66685d34eb74a8ca8daa0ee6b1113bc77ced6135bce3bba21640080b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0012.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0012.md",
+   "bytes": 183,
+   "sha256": "83acac04bb56c4d467cd3a087f12a717a0bed459bd5e083f9f198378bcc5170a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0013.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0013.md",
+   "bytes": 183,
+   "sha256": "e0b516e538ba1dc1977bc292e5b42c6cb38b4a955a472350355ac375118b80fb"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0014.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0014.md",
+   "bytes": 1128,
+   "sha256": "272b5fa4dfa3b943a0e4e4644f07abdae10f4bb2b8c4ca85d08262740f9c41e5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0015.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0015.md",
+   "bytes": 187,
+   "sha256": "7b3535dbd18db20bc9c1910e9cd0ee7ed7dce69d37e0e7054e3bc10cf0a030bb"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0016.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0016.md",
+   "bytes": 193,
+   "sha256": "2dfd6f23d19119cef2ca29951c5a626c548aa240649be6718b3a1a6dbc47dcad"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0017.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0017.md",
+   "bytes": 242,
+   "sha256": "7c9233b424d6c86093e8b6d58a95be7f09db16d95360908a356b58ff001460e9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0018.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0018.md",
+   "bytes": 485,
+   "sha256": "63426249831b64a91d7ae01c1df875887a8d347b571d579c30cf8b55dff347c8"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0019.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0019.md",
+   "bytes": 195,
+   "sha256": "b71d34cb3cdec31b8044b1d9635578158225421bc6e422556241b4f1ca2792b3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0020.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0020.md",
+   "bytes": 315,
+   "sha256": "9955f32e8d8d5336a237a9b7ef8e7bfc16334ede9160773e14fca5fa32521f4a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0021.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0021.md",
+   "bytes": 871,
+   "sha256": "0c179c00e5019d6b4a47c9c9282ba5f1b7ecad28f6b978db23441c1731bc0924"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0022.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0022.md",
+   "bytes": 289,
+   "sha256": "4332fba79e89eb0a15780041680b24bae227e3ea34f8c118d3dba4988d608952"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0023.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0023.md",
+   "bytes": 1094,
+   "sha256": "4d759e3f9ad0b93cdce74846c8cf44f4599a8830f66cdb04d44d668e0f17b34d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0024.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0024.md",
+   "bytes": 1303,
+   "sha256": "a27996341c44a778242733e7417bfd26248b1b39cf5f56d6f181e5ce381f9385"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0025.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0025.md",
+   "bytes": 1030,
+   "sha256": "3a5252f145280e75e9f67ccac2d92052f55cfa8a548b33251c45f1a90d0ff388"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0026.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0026.md",
+   "bytes": 195,
+   "sha256": "569a794c419123f792173ac28bd38aabe6b2b90f038e0785c816f5dd4423fbc2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0027.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0027.md",
+   "bytes": 237,
+   "sha256": "950b6ded626f6ba9b92a84d63d0f40e7e10d3ee5f645f15910e95c382721ac25"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0028.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0028.md",
+   "bytes": 283,
+   "sha256": "d51f2654cfb4de7307119f43b92135cde343e16a99cd9aa1b648333919f1312e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0029.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0029.md",
+   "bytes": 337,
+   "sha256": "8d0ddff77bdb3f67a3cfd878bc0b2f63e3e95aa2a31fbb977f7d1e09cf70abcf"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0030.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0030.md",
+   "bytes": 203,
+   "sha256": "ac4660522938d6a65119b7b812b3d3ef7bdd99951b155dea7013ecfe85b4f38a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0031.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0031.md",
+   "bytes": 185,
+   "sha256": "a1a416b036caef479c1e4c412e1d42fe4441e9ecc942c158de9409c9c7bef9dc"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0032.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0032.md",
+   "bytes": 165,
+   "sha256": "8e43e2cc61067d6943f4764cb2ed81126aee3b9ae502eaed935f4dd2265ae0a5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0033.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0033.md",
+   "bytes": 187,
+   "sha256": "cac0da2483d63e255d26c654069e6ed27e15d48ce52381ff68c01f78a9c91f27"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0034.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0034.md",
+   "bytes": 264,
+   "sha256": "22b8de118c99ef4ec09aa42d6b2b1ce3904e6c20f1026ea356b710423f7fbd06"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0035.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0035.md",
+   "bytes": 191,
+   "sha256": "fdd73a62cbb1ac2811f403eda821e2e567de7671c6760ed64f5cbfe63d3ec2ee"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0036.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0036.md",
+   "bytes": 205,
+   "sha256": "cacb7122f1cae8dc02cba2e6a1e24e62b54a3c42bc6fc35353e23dd28030c4fa"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0037.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0037.md",
+   "bytes": 201,
+   "sha256": "5a688ff2af634b8ee1e98b4ed4a6a07160f43dd63db3970bf646b30690b1c721"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0038.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0038.md",
+   "bytes": 209,
+   "sha256": "b2be411ae20ff0e94d2fe2cb28807f6d86d47a844207b50d98673da2b7c4d3a0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0039.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0039.md",
+   "bytes": 197,
+   "sha256": "5407c6159c43381e63fe345e9b40be8e666b1904f17f08cdfde30b9a8f810e50"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0040.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0040.md",
+   "bytes": 189,
+   "sha256": "fceb7e16f2cb3b13716d6bf220786637a5fb5bfe4fc14b10f03560260ed8bc2b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0041.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0041.md",
+   "bytes": 189,
+   "sha256": "147aa842745607b0e290dc5878b29964e5eb0fc5d4ef94888ca7476330219b8c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0042.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0042.md",
+   "bytes": 199,
+   "sha256": "94c3fcf2321086c9fd3224ceccf9378cda7dab02788d9f22dd792e950609cd4a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0043.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0043.md",
+   "bytes": 195,
+   "sha256": "3b3330e1114ca0af9e3303b5fc66d7d8cb37fbb13d54fd60b4ecbe7b674b4256"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0044.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0044.md",
+   "bytes": 197,
+   "sha256": "a9a53e12fc24aabed17a5da7b81c279be4e31547909238906b7b66958013d7c9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0045.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0045.md",
+   "bytes": 193,
+   "sha256": "ceb644e18390bf04783ba5c70fd2e9fd19fc4e39d60613879ebafa0eb0598ccd"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0046.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0046.md",
+   "bytes": 195,
+   "sha256": "9468a2362ed3fd5e2c902dd1cd7e43199f8982985d55c3633cce8ea3a023ba0a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0047.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0047.md",
+   "bytes": 205,
+   "sha256": "963ab4c4c06f074e4c8c7c9b6c3062296430032e2d846fd9102245c823fa82c2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0048.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0048.md",
+   "bytes": 181,
+   "sha256": "8f2506423804b92bd7357d299149ab34babae87bf83070eb4a331d1d339c1e26"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0049.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0049.md",
+   "bytes": 1313,
+   "sha256": "21b264a698e96eae9fe1877eec0da8a75e56e5fa7916d283882f90c4df50b163"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0050.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0050.md",
+   "bytes": 409,
+   "sha256": "08088bba7a44b51f1007ff4436af8a38300565eadc24a9ff9099ddd210ff40a5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0051.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0051.md",
+   "bytes": 290,
+   "sha256": "f27928c6b7ecf3d0ac5e2a8ea285e226ee4575fad7505aae8a9bf056fd8eda04"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0052.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0052.md",
+   "bytes": 199,
+   "sha256": "f317797197e68fab5444dba1dc13bee55fa2e1b31395120029a464dd69aede31"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0053.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0053.md",
+   "bytes": 187,
+   "sha256": "466ca15a9472b5c1de4bbf57870db39efcc7cd64942122768547096fe91d04b2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0054.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0054.md",
+   "bytes": 189,
+   "sha256": "d3826c19cf387baadbf890a2b470b445f2b3997201baad6878ab959168a88d1a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0055.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0055.md",
+   "bytes": 193,
+   "sha256": "3aff2ddbc156320f4fe1d0f98e144be58b52b2db42ca3315bbe48c235219c54d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0056.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0056.md",
+   "bytes": 185,
+   "sha256": "9fc3befc2ead46b426d8178209ee11e7261b69b5edb75146b49231d978c61e50"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0057.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0057.md",
+   "bytes": 189,
+   "sha256": "c7d72f3841b696bf8f66ff25a8929f1d0f87fdf20cc33c0dcd3446d325527f16"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0058.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0058.md",
+   "bytes": 193,
+   "sha256": "2eda1edd58430ee90a3eca4c568474e741654370a221f8600ffd81b4e92d7667"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0059.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0059.md",
+   "bytes": 201,
+   "sha256": "57e7df2bfa4693bccfd92d48d91dea127b9833f505835a80666d1c4506dcafe1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0060.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0060.md",
+   "bytes": 205,
+   "sha256": "3b815971ef53941e630fa1f11d8afeaf07f777e2e70bc92f8e8b8b0fcee8d557"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0061.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0061.md",
+   "bytes": 197,
+   "sha256": "8900ecd79e80ec9ef320c7fb5ac30065f9f0087fb7b1eabf0bd42da7156eef0e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0062.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0062.md",
+   "bytes": 191,
+   "sha256": "3b7c2ed9b7fc0fed0a3778ed50268a79844b41174622f6cebbcdea84e0b05ada"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0063.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0063.md",
+   "bytes": 189,
+   "sha256": "da23e16fdca18881b38b22d5ed3463b04b629f14cf8edf3522b199ded606c4dc"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0064.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0064.md",
+   "bytes": 193,
+   "sha256": "78ef1e030818735b510b2a754ac043c23a71ad250b4ecf7ffc2cb3353a6e6986"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0065.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0065.md",
+   "bytes": 195,
+   "sha256": "7e448eb60025e9cc32d05db07990f0b1e6e62526be2f4541b304e231a3aa554a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0066.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0066.md",
+   "bytes": 199,
+   "sha256": "7d581b787e4c7fb366b8cf252d21526feadb7b6d08d0c574ca05b88b2f81b6d6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0067.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0067.md",
+   "bytes": 191,
+   "sha256": "1a3a9bed34898a0b2e09a58c1f72a088f0aec55f8c5669282aa759406dedd6a1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0068.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0068.md",
+   "bytes": 197,
+   "sha256": "9cee8dc46176d86916878e847340f3ee7cf978bf9db7ac716b685a26bfa13ec5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0069.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0069.md",
+   "bytes": 189,
+   "sha256": "e93851383eea50e3894cd6de2627de78e0642510c2cfdf1c1eaab3db8a172592"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0070.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0070.md",
+   "bytes": 201,
+   "sha256": "4ebd1d6f3eeb46287ca33cd43db0237384831ae15aadfefdd641591c18afb6e3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0071.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0071.md",
+   "bytes": 189,
+   "sha256": "790a79f61e27eeec17aec8a7dd170767ae23ad28eebc3201ee791c54618c4650"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0072.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0072.md",
+   "bytes": 187,
+   "sha256": "44330690037a2d473f3b088f290bc6b9867fb5a1db6eda85acf56a1a67a443ee"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0073.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0073.md",
+   "bytes": 189,
+   "sha256": "49964f33e347bf5fcd011ceca9e25049875c17d516f50ac981bddd3d4b33cde1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0074.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0074.md",
+   "bytes": 1331,
+   "sha256": "a3ffcc995ff2f6bfc3884d0c5df040afc9b3c88b4f742f76b9ed0bae14580994"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0075.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0075.md",
+   "bytes": 207,
+   "sha256": "507020843b622ca4bc5775c002d6345fb6df5ed5eb8aaab25a47071c0d5da6a2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0076.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0076.md",
+   "bytes": 203,
+   "sha256": "95df26b2f56ff27004e8f35cbdb55e72d1fe224dd4d365ea7d4bdb90a95e8f32"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0077.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0077.md",
+   "bytes": 203,
+   "sha256": "c68e667201c8060097bba13b56bd10a51e572d4073d0aaaac9f3b8ab072abe3c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0078.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0078.md",
+   "bytes": 199,
+   "sha256": "4eb92a1e43bb551f713ad5714f7be1c3c9584c060205cfc8713d5020d2f32c61"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0079.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0079.md",
+   "bytes": 203,
+   "sha256": "7dbe684ace4abd04fe1e8ddb44aa2fe511c683e306a72db7067aabdb516343bf"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0080.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0080.md",
+   "bytes": 175,
+   "sha256": "408f904dbac33f51d29d921c1ccddd3ac6dd1c308c62cc72b547cc13e52d4fd7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0081.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0081.md",
+   "bytes": 199,
+   "sha256": "e8b2cb84d95f9a3be070ac3e7b4dfb1ec8b230001a9802eac5a76ada237b06d1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0082.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0082.md",
+   "bytes": 217,
+   "sha256": "fd173b4dd0b2d3ee6d6d6761e7c3d78a9cf5c76a9ad7628a8801689d99be8e8a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0083.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0083.md",
+   "bytes": 207,
+   "sha256": "ba8a3d8917a1c9e03888ddc4feee6b2f4570dd5194ffe87238da946f2e4338db"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0084.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0084.md",
+   "bytes": 203,
+   "sha256": "0989f7d165250fbcb6943570cfd62d0c56e56deb8f9180b35ca65ffa077d3b59"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0085.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0085.md",
+   "bytes": 191,
+   "sha256": "e2ef8d450dd66192122fa3be229a0d35cf85ea429bda9807e863fadd654da2a9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0086.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0086.md",
+   "bytes": 213,
+   "sha256": "e3f6ec62e292f53da0f2115e2ee698a8a9c8944956be5168ad2b984170b83e29"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0087.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0087.md",
+   "bytes": 197,
+   "sha256": "f14c3e9d15a2d001e0b45b71feb9a4d46d623d7f7b45bf44a3146d39d8bdc2e8"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0088.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0088.md",
+   "bytes": 163,
+   "sha256": "9b1897ca9c3ec39a4d286bc4e6515fa9fc4ce2595f699e8779b7bb8692b02130"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0089.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0089.md",
+   "bytes": 1297,
+   "sha256": "b2e3ccad32189122f6d4f46e617138cddc480765d9db8f90a65209fbdf669d8e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0090.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0090.md",
+   "bytes": 213,
+   "sha256": "8ad80a4cd9200f6cbb159d92518f4814fe95d9e0bfb2a005ede0e3ee302bb85c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0091.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0091.md",
+   "bytes": 282,
+   "sha256": "a2869ff38ea31050520e97a1cdb01635f61a17aece5b2bdac956181796415a93"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0092.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0092.md",
+   "bytes": 223,
+   "sha256": "663b4ff99adaae7b4322392ce16787b60eeecd74a098745447aed54dc73de23e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0093.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0093.md",
+   "bytes": 223,
+   "sha256": "33e6d51b5be43f9bb850b5d7ffe7eabe7a1b5caf0c0af15dd8ff3c6b16b10d39"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0094.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0094.md",
+   "bytes": 167,
+   "sha256": "8fafa0615f56d5a84df6b301cc16c4dd85ae6f4f94073b996f9ef50250ec5783"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0095.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0095.md",
+   "bytes": 209,
+   "sha256": "158eab3b20ceb277f464b1bdace02f46dbaea1d24a314362900f6d2461a12241"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0096.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0096.md",
+   "bytes": 195,
+   "sha256": "53a9d9b12a54f15278f0d9ba3cfbc754136066cc2b1e87f6a23048cdb63175d3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0097.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0097.md",
+   "bytes": 177,
+   "sha256": "807100f0df15517138c751cb719554af1c01dd3a39b045b1e2e8fd789c2b7e2d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0098.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0098.md",
+   "bytes": 193,
+   "sha256": "6113e3da038bccd98c7624d4b9a54ee40c6720b95e1cbe844b0f444ac68b2c7a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0099.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0099.md",
+   "bytes": 199,
+   "sha256": "645ecf1e1a3d06a497e51c34ff8b91ca8b797fb7380c31bb4d96f6415aa946c2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0100.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0100.md",
+   "bytes": 179,
+   "sha256": "b0ac9536cf2f5c19738266049bd17dc33130df3f13b031e6d76d4f640a01db80"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0101.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0101.md",
+   "bytes": 585,
+   "sha256": "d5844aeec6515b3c67381607bcec02d588f0b0b603aa1f9576422210699ba2c0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0102.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0102.md",
+   "bytes": 419,
+   "sha256": "119f517b17f4872069f5bb7e3dcd578f73090513a851f913f229867a117e9482"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0103.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0103.md",
+   "bytes": 189,
+   "sha256": "c8c949310cb6f8b4d0f36084833cace7af53a8657e59afe40440889d1fb2d4cd"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0104.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0104.md",
+   "bytes": 211,
+   "sha256": "aa95ec0bbb0f2095a4264165f22b25a124c738acf17e8972d91c503caf28968d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0105.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0105.md",
+   "bytes": 209,
+   "sha256": "dbf8b9c80e85449777c53625a42d709101a1d6c41181f60360da89d1da573d7d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0106.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0106.md",
+   "bytes": 195,
+   "sha256": "abe984af3b9803222bce61639b2a5a12f52e7251819326f476518764649be4b9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0107.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0107.md",
+   "bytes": 195,
+   "sha256": "0cdee2f4ea3db0ee08f153a7387bc1681d022aa1b1d69251afe12d67cd3046ea"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0108.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0108.md",
+   "bytes": 193,
+   "sha256": "24755e477165a8ca71573cd67422c662626a477b6949f64c734fc74bfd552884"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0109.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0109.md",
+   "bytes": 207,
+   "sha256": "4d42b6e96e239e7af89ee813e853962dce62c928e1df38c60e8c389beb459ab0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0110.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0110.md",
+   "bytes": 205,
+   "sha256": "3570e5cde8c1e5194d9d43d6bbdd26de1dd8c6bf5124c89bdcd530d82b0e287f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0111.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0111.md",
+   "bytes": 197,
+   "sha256": "04cf68f9d2e83fd646203add3654e367997341f757085a5c84189e18e31eea84"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0112.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0112.md",
+   "bytes": 193,
+   "sha256": "f2f617ee8644bd9cb713e4f4f3a318cff481b3bca32f0ca81c9c6bead1c4a8d3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0113.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0113.md",
+   "bytes": 191,
+   "sha256": "0a331706b8d0cbfe88445c59b5682f9b49727d3fae6d2b3a569ad4de22cefafb"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0114.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0114.md",
+   "bytes": 1316,
+   "sha256": "a013d7ff62b6d1959fb07f069d931b01ab8fb757037756e754ed4ba2e82b0e41"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0115.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0115.md",
+   "bytes": 286,
+   "sha256": "91521cf14bb993dab790dc96a6a52143ea54c61987c894710b362978b5180301"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0116.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0116.md",
+   "bytes": 446,
+   "sha256": "a503ae70d3f23d0bff367a90ce80ed39d4e87f77df8c5921e99d4aa57844e9cd"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0117.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0117.md",
+   "bytes": 275,
+   "sha256": "78f02331b53e879921f2eeaf7f432bb31714d793ec648a240a3489c0e222e842"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0118.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0118.md",
+   "bytes": 426,
+   "sha256": "0ae9b7f1edb11c94d0721fbb68d94de01186a71a8c53f5a3572c8eed89d541a0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0119.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0119.md",
+   "bytes": 187,
+   "sha256": "fcf154fecd58c66e0a3ddb77877d56142f817a4545a862b09a34c8fd936ddd48"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0120.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0120.md",
+   "bytes": 185,
+   "sha256": "30e4bf9afcfaa8b5ea57207f66398eb7004d56961690e509dcfc628ab4dbae8b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0121.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0121.md",
+   "bytes": 189,
+   "sha256": "c06d04dc6a71e77c68c760dd2fffca5b58c2fb2efd3628540e7cbf461b382247"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0122.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0122.md",
+   "bytes": 183,
+   "sha256": "b05b5461bb52fe761cbb6756d877c727522b4b29b0bd39db18d08b46bbadfe7b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0123.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0123.md",
+   "bytes": 191,
+   "sha256": "40f2d8cdd2f836599dff78ab72f61d9e79414146783c3bbb0a96f3f850fea170"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0124.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0124.md",
+   "bytes": 438,
+   "sha256": "d92fd570e5b8e7e4f9e985dbf7d1019ef22946a33230bab675afc7670aa80789"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0125.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0125.md",
+   "bytes": 217,
+   "sha256": "388f6568b60c5cb375676b8dc5e09d0fb2ee88c0175b5d0ee398f9c008a86d2b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0126.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0126.md",
+   "bytes": 205,
+   "sha256": "2acb2b1f80f9e82939e27566151a44cbeacf06b3385ec2140cbc2a42658f642a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0127.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0127.md",
+   "bytes": 175,
+   "sha256": "11196e48ee2b5101b6768af063ab1aa03badce6e85c6c85f80b189ee22bc5c77"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0128.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0128.md",
+   "bytes": 203,
+   "sha256": "5b6ac150340444fc3cb1ef600c436385360e1f60b54dabdd2be48b006849d5f2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0129.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0129.md",
+   "bytes": 203,
+   "sha256": "78bb0c2c911e38f7042e40cba5ecaf736a06c5c63e4aae6bd4b208f15e633f26"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0130.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0130.md",
+   "bytes": 201,
+   "sha256": "d974bbe9750e9e9705e997ab928b247ac3bfb6ae79ba3720e350822479ef5ff4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0131.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0131.md",
+   "bytes": 199,
+   "sha256": "bd5262cfeaae9687fa29d718697e7698988292d5e8d4e01698cbca3db43d50c9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0132.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0132.md",
+   "bytes": 193,
+   "sha256": "7eb0e215e8a087a840e167aa382f26cd8c5ffb8a2b02a0eeb33903898964b36d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0133.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0133.md",
+   "bytes": 191,
+   "sha256": "f703683758bd5510bc8f4a7cb7c1150f858aa72a4fde0d9aa6b520fb4ccb107a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0134.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0134.md",
+   "bytes": 201,
+   "sha256": "e8aec7e57cb1fc10d4bcc84e06dd5f2a922cbc2804974571a940ced6dfe05205"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0135.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0135.md",
+   "bytes": 201,
+   "sha256": "145844883a31264c7b03852ffd3b2f47c8df21c6531f3f4b4a412231d8c09554"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0136.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0136.md",
+   "bytes": 461,
+   "sha256": "79e2858f6d434376c3787625d6eac53591c85654407afa62d62f9956f0e2caa1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0137.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0137.md",
+   "bytes": 205,
+   "sha256": "b807908ed768869db56527afc70154a92d0324415ed74c761b693004718b66cb"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0138.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0138.md",
+   "bytes": 195,
+   "sha256": "8ccec7184abde76cffbed0046913c5153059692275795a47e7b7e87afd55c3e1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0139.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0139.md",
+   "bytes": 211,
+   "sha256": "64bdb0fb14d0f7f74881c183891a33a238677873e27d312b33c29aa0e19c1897"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0140.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0140.md",
+   "bytes": 185,
+   "sha256": "459feb7ac68b8d3722e7384b62c85725e5ac8e07b10e3c38fc73ddcdfbe1c280"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0141.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0141.md",
+   "bytes": 191,
+   "sha256": "ddc35dd5356759693382c410d247952591d21b39a8ea36bbc96ea49a9119771b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0142.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0142.md",
+   "bytes": 191,
+   "sha256": "80ca993b5cefe0e078f99f55b2bbdc568207262fb8b51d2ae7d56e8fa2db91e5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0143.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0143.md",
+   "bytes": 209,
+   "sha256": "0680d6147da1c249c0a6f51b3def3367e4202162034dc65ca49fec0391b0adb6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0144.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0144.md",
+   "bytes": 267,
+   "sha256": "75c0deb3c9a8b1d3e7f56a9d234f8f28cc4d6aa5d5004e2e7fbc63ba4b58a8c4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0145.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0145.md",
+   "bytes": 269,
+   "sha256": "d314b89fbb7d4fad55ae93b2c81e6af4ce88ed4b661702edf06b744772ef5014"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0146.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0146.md",
+   "bytes": 1312,
+   "sha256": "770e01f4acb6c015b83fab651ef6739c5f21277fa4f652e20ab9b5ea7f8121c8"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0147.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0147.md",
+   "bytes": 242,
+   "sha256": "ca8ab68815c13f03a34cd01445bc61c71beff9695341b9ac48b2b9f5c1415096"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0148.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0148.md",
+   "bytes": 250,
+   "sha256": "5efb03f71dd819765b6eda3b663cf5270a42d91656041303779f76c79e0b0888"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0149.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0149.md",
+   "bytes": 227,
+   "sha256": "5008736edb6c8ff72e2f117c4b6fda408a2c1a44dc307307d86ec2da3da4484b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0150.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0150.md",
+   "bytes": 215,
+   "sha256": "54567dde548c7082afbbac9eae8ba77fdea8006539927ed34281b0b32dc7b4eb"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0151.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0151.md",
+   "bytes": 264,
+   "sha256": "97892689590d611f337d293b469bb422e9e6d2e11843d307bfabdb0f91d34448"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0152.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0152.md",
+   "bytes": 247,
+   "sha256": "9263d68b121a03ab0ad0869aa0e784c17a2ffe688244489802550a6adc5d3b5e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0153.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0153.md",
+   "bytes": 233,
+   "sha256": "b0d8224c698e636edd307b2f48c4afb3caaf1a7e7b07446ed1bf0ee73b799d22"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0154.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0154.md",
+   "bytes": 231,
+   "sha256": "61d784eaf28a13ed4fdf1a6500538b391169e57f82375c2c47a056d5dcb19010"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0155.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0155.md",
+   "bytes": 264,
+   "sha256": "d31d90690480718ebdf258fd1cb6b1fed9b5d2c09b0191f4b7cf688bd5cbbda3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0156.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0156.md",
+   "bytes": 171,
+   "sha256": "7d305b066fb464032ed7b98a5e203519c634c9c6dcb1a3bb2f82ac338e6a4dde"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0157.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0157.md",
+   "bytes": 193,
+   "sha256": "e9a87dc5e6b39f1af509869a926e7794cc28886481c1b47b82e5fa69068095a9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0158.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0158.md",
+   "bytes": 193,
+   "sha256": "2382696411e8a8d205ef003fae91d7749fae3899ac27b1a1f92c4ac253d71f24"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0159.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0159.md",
+   "bytes": 193,
+   "sha256": "52c93f8d7c17783625689486fe36626b3b574e733f653654332ffb28f278c109"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0160.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0160.md",
+   "bytes": 181,
+   "sha256": "e4cf290a06611a0c45b8c03f5c7ef7eaea3659a77d19243e25d42452fd9ebe1a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0161.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0161.md",
+   "bytes": 233,
+   "sha256": "bd6aa5294ec5dc6735f2e46176bf94079458528d0d2b83edf89a165e292fa49e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0162.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0162.md",
+   "bytes": 1297,
+   "sha256": "7f234fe1e7da630784b003ff21eb8f9abdce8fbe5557eee1ef7bbbe10d4e5978"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0163.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0163.md",
+   "bytes": 187,
+   "sha256": "63ccfad84643a5f49c41c8e65ec081fcdf5a77dbeb9c807ea60884e7fb29601a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0164.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0164.md",
+   "bytes": 187,
+   "sha256": "423b5b943f6bde515e97e94ea269f39066f0d8a0c4422eac9d51be3e36fb5f43"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0165.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0165.md",
+   "bytes": 181,
+   "sha256": "e70a2f54c96c4af9f0b98e7a6cf6e903d3f12156876190f008c6ed730379d806"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0166.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0166.md",
+   "bytes": 181,
+   "sha256": "6aef23955a719bfb18856ab7f6d9abbfdcbd87868f3519bbe62e88a7965fad03"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0167.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0167.md",
+   "bytes": 183,
+   "sha256": "419c979162a8ebd6bd20e7c8cd0112b2828de99c54a3425c843fc2e036b45080"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0168.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0168.md",
+   "bytes": 209,
+   "sha256": "05c0f085a3b05160fe07965c57a990aa6dcd1123be29ecdb5964cf5d2fef9ee0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0169.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0169.md",
+   "bytes": 199,
+   "sha256": "9da9d67038e43eafeccab69de01da0cb2f55a8c60cb7252037fbd9a70d15c49d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0170.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0170.md",
+   "bytes": 187,
+   "sha256": "5bec8b784d0b2c6f99fd77fb7570bb7271b80531405e1d7d56302d3b7cbc3dff"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0171.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0171.md",
+   "bytes": 187,
+   "sha256": "37ed406a9337d2a6a9ff1e5a11082c939941fffe642127a2c46484ada8031ec9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0172.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0172.md",
+   "bytes": 179,
+   "sha256": "4c8f31d30d34844f1410bdbe48cbe1e0fc68a7109130de14a22e932c3e31e009"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0173.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0173.md",
+   "bytes": 195,
+   "sha256": "17fc2ea0913aa237492df63bc30639197b734c633acfc03ffa21e873ad8468a7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0174.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0174.md",
+   "bytes": 209,
+   "sha256": "2f132b3584305614454fb416aba9403ce7a48f394ed4e31ac15eaab85a54eef9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0175.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0175.md",
+   "bytes": 183,
+   "sha256": "1045e191356490f4fbfb462a72995035ebef0a85bfc4c793870452b204aae95e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0176.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0176.md",
+   "bytes": 189,
+   "sha256": "9fb7993271fde991d5d53ba2092cfb7dcba2f4996a0838c8494e16dc65847543"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0177.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0177.md",
+   "bytes": 189,
+   "sha256": "7c46e248d58fece2b6c39379b4190e9837a8a192a9c8bf71ce7969a9fad39854"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0178.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0178.md",
+   "bytes": 189,
+   "sha256": "6d8fb83d8a77bb31524f71645a3113a77e12454e53ee59a8be7845e21c30d727"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0179.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0179.md",
+   "bytes": 195,
+   "sha256": "7d7defd2f3132003fd70acf4dfa43ac2e305d88569653846592d167efe769bb4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0180.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0180.md",
+   "bytes": 177,
+   "sha256": "2d97efae7647dec4b63f1138c71f722dc6a594f066eee0364f951094c4c048f3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0181.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0181.md",
+   "bytes": 201,
+   "sha256": "ce577345b263457a1a93b3ac2e2c4dcae8e61df8bbe517d750d73b4e472f6fd5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0182.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0182.md",
+   "bytes": 195,
+   "sha256": "854a1ae62960b5a901b52ac86964c31aed4ed528e692972bcc5e56c6d8810487"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0183.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0183.md",
+   "bytes": 205,
+   "sha256": "03c4d74ce2022a084a5502c186edc73ed6c57b26b1a9950e712246e3d5ac93c1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0184.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0184.md",
+   "bytes": 189,
+   "sha256": "8870cc364388a8dc3c562abe933a44bc92032eb4889bd4539edb61fa76bd0be3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0185.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0185.md",
+   "bytes": 193,
+   "sha256": "f1de5cb14b44b0ad8cac153912a1aa747c1cf94499b0bdb1a4a7d2445476e894"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0186.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0186.md",
+   "bytes": 191,
+   "sha256": "2c7a7b35716c7aa3560934e7de48d20a22d0d5c2bab6d73b13bf6d7bc0df9c03"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0187.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0187.md",
+   "bytes": 209,
+   "sha256": "13d2b35e11a3baad24269640bb1b1b19b0769e57567b36ea2c2720c45685a4bd"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0188.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0188.md",
+   "bytes": 1311,
+   "sha256": "b3196514619ab9341971dab60e31bbfc595e6d5f49c03207735f5c72227b025a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0189.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0189.md",
+   "bytes": 687,
+   "sha256": "de9b27852b8f3df78facf032869c0733f78542995afd5db17976b98c5cfab8a7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0190.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0190.md",
+   "bytes": 211,
+   "sha256": "8c48465ed595032234a8f1c462869f5485062795d090c9cdca83fe7612a5f83d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0191.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0191.md",
+   "bytes": 199,
+   "sha256": "a1c9bab0f5b9f47a1c77334b9a6f452e17cd1a43e5d00f14f27aecccdf68538d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0192.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0192.md",
+   "bytes": 185,
+   "sha256": "e34f7474b7d0c50c229969cb71e7247d8d725703d1af49cebcb3c52c553326e7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0193.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0193.md",
+   "bytes": 195,
+   "sha256": "c21010f10d5b37452b19202cf8d763c7e44dbefe5fb1ec6502e4b848507aef4d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0194.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0194.md",
+   "bytes": 197,
+   "sha256": "af78edbd849c5c74158297a4d49fbc732841b4eccad14e658e7a7dfb58dc77f7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0195.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0195.md",
+   "bytes": 187,
+   "sha256": "1098278db0ec089c0d1b26a09b21a4fe2bec3961d15c1632581fee4f0d8d1324"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0196.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0196.md",
+   "bytes": 201,
+   "sha256": "f9d10348942675e2f5744a95533db2995088f54ab6ae0e4a08eba584fcbaf601"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0197.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0197.md",
+   "bytes": 203,
+   "sha256": "d7a6dd729994b9ad648c5dd910242bda886b070297956dd313c307f8fd6c3143"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0198.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0198.md",
+   "bytes": 203,
+   "sha256": "49399667ec66604f833fca60eb96d8cdc5227a4a1e65c08436992e804eff2768"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0199.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0199.md",
+   "bytes": 310,
+   "sha256": "3401f9b46964f53d34f1ce416ce4f037f7d4ca7c38a164666fe33be3a2edef01"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0200.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0200.md",
+   "bytes": 185,
+   "sha256": "5f029dbb1b68c8a93e1c64e531fb000ae4713168286912b401967967890af170"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0201.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0201.md",
+   "bytes": 197,
+   "sha256": "7f11afd6a8dfc6ac2e7867dba4fb923743e4dbaf7127e2b803a345209f4d211c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0202.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0202.md",
+   "bytes": 193,
+   "sha256": "316f26d01cb4296afaa82d0aa434047210c5d972595123b9c7cca2dbdb5ef475"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0203.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0203.md",
+   "bytes": 201,
+   "sha256": "536ea3ec7c6fc31ad51859ad5a439aedd61c83200836c36d1cddb9ddb1da76f3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0204.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0204.md",
+   "bytes": 211,
+   "sha256": "0f0208a002fc8b7cda28535180cbeea121e96da989fe7cb447f8b83a4a852272"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0205.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0205.md",
+   "bytes": 207,
+   "sha256": "fd49ae580e803e1b951dbee6e1aaa9962b736510ddfa8bff2563f9110b8e0f9c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0206.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0206.md",
+   "bytes": 197,
+   "sha256": "03f1aaa885cf980799a43d48220817cda31abfa953e21dc18d97114ee996ca8e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0207.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0207.md",
+   "bytes": 187,
+   "sha256": "22f5c242176f3ad318199da7b472f86bc603e4b3f8962dd59fe9f507122fc83a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0208.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0208.md",
+   "bytes": 185,
+   "sha256": "62d4008300e6aaf3c364cce40188116c3f006710e61bdd10fe48e508497e1a1c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0209.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0209.md",
+   "bytes": 199,
+   "sha256": "8c8e1549d2d81cdc3e20826854679f059427e2fd625583d3d1ba8cd8f62770e1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0210.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0210.md",
+   "bytes": 199,
+   "sha256": "08c1da2153ab504b0f685e02eaa3b7c68cb3999f833ffeb219efdefb0b0ab2ce"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0211.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0211.md",
+   "bytes": 195,
+   "sha256": "4c0f062f075214fd10c75e1330de12c363c7c74534749ba2fa55e257733f778f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0212.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0212.md",
+   "bytes": 193,
+   "sha256": "b92c28994bf5434df16c2bc4f5dc0da133d8aedcc55f04b2f5102a0ee452b741"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0213.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0213.md",
+   "bytes": 245,
+   "sha256": "37bf1d6cb01aabca3477540f1041af8f886e84008565052cecbceb37a8e1ba82"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0214.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0214.md",
+   "bytes": 296,
+   "sha256": "21ef045cc4786d1a1f7079578d5f0c86d4891f2bee620fac6f788dd6dba47a90"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0215.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0215.md",
+   "bytes": 205,
+   "sha256": "a10116a46edd62602026f3961c445c1cbc2b2257cbde4ed0eb7a5c1bfaf6ad71"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0216.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0216.md",
+   "bytes": 332,
+   "sha256": "a6b4caf4bdd7d12a0041266643251f32ec81dade294737279c4d1e8c90d8436d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0217.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0217.md",
+   "bytes": 205,
+   "sha256": "be56daadbe85fe1ba7cbfead13a364a373ff8a6ac081fd59f798fa0a1c07ea78"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0218.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0218.md",
+   "bytes": 217,
+   "sha256": "0f7a442b2f17290c2bb85dd0d2bf9c39c08ba27e5f9eb9d6e02052df05163963"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0219.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0219.md",
+   "bytes": 767,
+   "sha256": "b5c1b4dfada52432d69f84dae4c9bf5b31c851f9ed974acbc6b28df3d221a5e7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0220.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0220.md",
+   "bytes": 191,
+   "sha256": "b3906dd05cb1ce15700f4faab98853c8179be02645463befad7c5808d2df28d4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0221.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0221.md",
+   "bytes": 191,
+   "sha256": "a6cf6784dce5b199a642b1fc5445840d50dc7c369eaa89a578ca2dbb48aad6f7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0222.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0222.md",
+   "bytes": 528,
+   "sha256": "252751af1db0d242a58321e37aa211f973956f5ab57e9e91d863e0e0e2418192"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0223.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0223.md",
+   "bytes": 175,
+   "sha256": "d76f172deecbbd09fb5c2c334f85c555dac384f57af227fd9cc8bb3e2f339d91"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0224.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0224.md",
+   "bytes": 371,
+   "sha256": "27496334fe70f1622e7a073a524e2df754756d8724b3f37ff80b567ad84f75ff"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0225.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0225.md",
+   "bytes": 203,
+   "sha256": "443fc38371049d41d5244eec5b8229d3d9b2a417ff5491f9b399aa7b3410adec"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0226.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0226.md",
+   "bytes": 189,
+   "sha256": "41235b8fb152cc8223123027b72bbcaa947a1d2ae4ea8bb3f71b1a92c852c492"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0227.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0227.md",
+   "bytes": 193,
+   "sha256": "f5180c8158cf9ee5fbdd08bcaf1752c2d12bbb14193d99de81933b8c76e7af9f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0228.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0228.md",
+   "bytes": 207,
+   "sha256": "952e864b851b16a03d370ee8aec15535e364d7bac94f83346e8fb726a5bc8c6f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0229.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0229.md",
+   "bytes": 203,
+   "sha256": "d7cc374473ce308a3bf92a34a6cb61ea075ff5002e96795340d4f48021cf664e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0230.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0230.md",
+   "bytes": 224,
+   "sha256": "7c3520668092a990154d23f5a25e92a945cd46a02df6f5e2924aa7d61e6fee9d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0231.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0231.md",
+   "bytes": 1270,
+   "sha256": "3d5ae327c4748f16be591a592baa3af1ac69cef60fab06b9db02c7414a2263df"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0232.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0232.md",
+   "bytes": 191,
+   "sha256": "8136878f86f588947b8087d621b47dad7ae206aee4bec38fb70034f55b4d1e43"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0233.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0233.md",
+   "bytes": 197,
+   "sha256": "cca4ffb0eefb2d13b48c2d33dde062d911c4913baa8c1145e1fc199c965feae3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0234.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0234.md",
+   "bytes": 193,
+   "sha256": "cd803f9c05921f6cb4d97f9da4037dfbce50462a4b066d4088951427b0e55529"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0235.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0235.md",
+   "bytes": 207,
+   "sha256": "ffa165983c4989df8c5e06fac9d8bec92fa6c54c5c9580bcf2a1f011d54d4a6f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0236.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0236.md",
+   "bytes": 193,
+   "sha256": "c22d0a3418708698ad558da15d05d79113bb578d09179e9e5c87d603b176fb88"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0237.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0237.md",
+   "bytes": 197,
+   "sha256": "4e3e10989c95fda0e817d96851eb51abc95bbbc592d9299107fd460b574f4e42"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0238.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0238.md",
+   "bytes": 343,
+   "sha256": "7dc369e897b453cbc542a717808839c456899765a646b0e6f2641a01d6e4adbe"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0239.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0239.md",
+   "bytes": 845,
+   "sha256": "ee4c307884ca573d31519b2b6acdd7322df2772ef7e9ea740c612d99b9e07bed"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0240.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0240.md",
+   "bytes": 189,
+   "sha256": "870f5d4e38470615feb3ac722fbe046cb838eb347a35e853eeaad0e3ffa7fea2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0241.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0241.md",
+   "bytes": 165,
+   "sha256": "3866eb2a7910d4f47aed127886c57ef0bc754a892ffb3a67510143faf8872b53"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0242.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0242.md",
+   "bytes": 163,
+   "sha256": "99d4fac581c9a98aa87f1ed5aa94923c7ab25fdc4314a6d43e95c72fc9d4ac92"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0243.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0243.md",
+   "bytes": 171,
+   "sha256": "7aa08234870e918b6ff82ca2e7d31a8f1b256258cc510b098cb3868c0e4080b0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0244.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0244.md",
+   "bytes": 225,
+   "sha256": "2050d39b12884544af55496088f2d7f1af9caa655140ab189b44e2a4564bbdd8"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0245.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0245.md",
+   "bytes": 1769,
+   "sha256": "77482bac450efe79fd7704bb4f78215f4051886227d2596cb70994b4f168f3e3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0246.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0246.md",
+   "bytes": 1933,
+   "sha256": "aabea5b0e6937065082742aa59df4956f6b8f1e0ea4cda25f5eb417bf65f8d89"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0247.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0247.md",
+   "bytes": 1308,
+   "sha256": "7a6c35347766700fec81e510b936c3b1989d4239b61e6661953f0844737d2ddb"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0248.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0248.md",
+   "bytes": 304,
+   "sha256": "0b947ea35a43b6080c2e146fb6d705959b9286abd5ccd850b897bea9590a460a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0249.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0249.md",
+   "bytes": 9238,
+   "sha256": "d9058ddc104aab6b1e0a17c4707006875e38aa3649713d2662cbe7c0690494fe"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0250.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0250.md",
+   "bytes": 1060,
+   "sha256": "724a49150d344153c5eb315f440ae84b26743b767fe866930added6411aa8174"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0251.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0251.md",
+   "bytes": 207,
+   "sha256": "33ccb4fe8404b8340827981730efb8693eb20fb5147d97da070e7573f9ddafa0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0252.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0252.md",
+   "bytes": 183,
+   "sha256": "8b0494b6b2a0935e8afba393e49dda8604fa7f6b83619b553fd72c6927f97741"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0253.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0253.md",
+   "bytes": 209,
+   "sha256": "4fe0aa007ef0126425412c9319922fa1029b3630fb62f8ea7550d6fe4cfa5d7f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0254.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0254.md",
+   "bytes": 201,
+   "sha256": "294fe1258619edca40e41e495ec8af510891d46948b23076f27b68af141631c9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0255.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0255.md",
+   "bytes": 221,
+   "sha256": "ddb730229dbba19053c27ff7470663d0c9c145b23de5a8a33292f574cf42c85a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0256.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0256.md",
+   "bytes": 253,
+   "sha256": "1409ab1915a1f492e463e9eae9e4c54435d421b893ebbfa06811185c2c239071"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0257.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0257.md",
+   "bytes": 199,
+   "sha256": "a158def809430fe0c12627e2c5034572cac258918bfc769c593d1671ef1d680e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0258.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0258.md",
+   "bytes": 197,
+   "sha256": "1d8714be55097e1dc0d0c5b31ebbb7b86c8fb51083dfb401d19c373736687bbc"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0259.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0259.md",
+   "bytes": 211,
+   "sha256": "9e6c681f01facc32675d086c1149f60dd9dcd6c7a9fccfbf6e1cac245c93ec79"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0260.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0260.md",
+   "bytes": 193,
+   "sha256": "e9ef07b4782c4d7ed86adbdc61b39449ebcfcee92f85eb9201361dbdc17a1f35"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0261.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0261.md",
+   "bytes": 252,
+   "sha256": "c060fc50bd0b6a7d1a6c5fbfb5cc402e89fc04b8140fd72e696642ee935594d2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0262.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0262.md",
+   "bytes": 221,
+   "sha256": "71e8d80ae40df155f591547da11c0a387a8dc39703a971b83ef528df49ee7e76"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0263.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0263.md",
+   "bytes": 217,
+   "sha256": "ca66b64849f4832d70634af9356731e271bed4c1d7a3ef8b4ccc20662def78c2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0264.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0264.md",
+   "bytes": 229,
+   "sha256": "702677ef19963018c4717a751f155158da40da9e892dd6deb3e7e875fab2ea31"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0265.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0265.md",
+   "bytes": 1449,
+   "sha256": "9f543ebaf2bdd78ad0bc5e7cd76e616bd0884fd2d9ef06453c7b0b386e1dd340"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0266.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0266.md",
+   "bytes": 205,
+   "sha256": "2d13dea5732f1d3e44a1d058f7b214da18f2497bdb8f2a12b11778d073b69aa8"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0267.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0267.md",
+   "bytes": 191,
+   "sha256": "bbc9bc6e2660e77e975631e322772069ac93c76691ebec3a5aa0883290167de0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0268.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0268.md",
+   "bytes": 177,
+   "sha256": "4330e457cee793fc33fb871f9b895bb3dfd69ad4a7f0c153b6edac3c6f241c43"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0269.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0269.md",
+   "bytes": 211,
+   "sha256": "8f5fdf847bddc955c492e6e77c81e36e116bc4e87b141f323f79e329981d922a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0270.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0270.md",
+   "bytes": 236,
+   "sha256": "2e8e696cab4be4ce5f8a6986a28116ef91ccc48f558020716c759fe40d70832c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0271.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0271.md",
+   "bytes": 203,
+   "sha256": "358429e1bd37418d09efa2e59aae505f4bfeb8b53926b85dbadf68ceb536703b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0272.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0272.md",
+   "bytes": 193,
+   "sha256": "4767a209baec1ae7a8c31373f2e83ac572d63de78603bcea1bc28360e5d873f3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0273.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0273.md",
+   "bytes": 193,
+   "sha256": "c0fcd5bd3336bc361f26cd8c69d519eff6073f57f3506dc69928eb08dff52203"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0274.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0274.md",
+   "bytes": 177,
+   "sha256": "f8645bfc4c8379892f14f688bf70248fda86082865f5bb19a02cc4c114f31d40"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0275.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0275.md",
+   "bytes": 187,
+   "sha256": "193ee4e3678d191086e4cfa5c48bce576e7d836373aa0cfcceec451054866bfe"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0276.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0276.md",
+   "bytes": 161,
+   "sha256": "71a078842f675898513237a137efbe324b5a09b15454c3ed3ff458e50f87261a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0277.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0277.md",
+   "bytes": 167,
+   "sha256": "f61bc51a43b5d0d6dcb2fee9841b9663f1852c8e2744cd877f9cd876e4b51018"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0278.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0278.md",
+   "bytes": 187,
+   "sha256": "30d347960ceadc1bc8013cf37927eb99a659cce211c855055eb08075557a55c7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0279.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0279.md",
+   "bytes": 187,
+   "sha256": "85dc74be0c5d9aeb9f8709d7d17b580617ba42bab7ca01d6057267e33478c92a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0280.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0280.md",
+   "bytes": 193,
+   "sha256": "1d79b7fee4d6e229d735d3ebae5043ba5bf807cec518972e40945de7db0f488d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0281.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0281.md",
+   "bytes": 1323,
+   "sha256": "2ba8262a2ee8b39846a90f8673f218bdc8f7e29ba63345f47ab2292939dd9889"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0282.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0282.md",
+   "bytes": 191,
+   "sha256": "f8d593b052c607e1315cdae913d4bc1eec47ef2807794b52be92b619c4268681"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0283.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0283.md",
+   "bytes": 201,
+   "sha256": "7074d5f2dceb9d1140b1bf1da98126bdf7954c0de1988181a8a2e584070037d7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0284.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0284.md",
+   "bytes": 181,
+   "sha256": "8077b2f805e402f537669c6e0d64a9c82e3b9c9d15e82530cc4ee0a8066d2010"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0285.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0285.md",
+   "bytes": 175,
+   "sha256": "46286f4dcff16e0b5a0f801e5f84cc82371e52e1cdbe2af4420a73df45065b82"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0286.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0286.md",
+   "bytes": 193,
+   "sha256": "7ebd7bb2d614f2469935c677ac7797722fb1c8a95515807e8e9b318fadffc295"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0287.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0287.md",
+   "bytes": 205,
+   "sha256": "2d5ad8f8f688fa18a8487dac294aa1e595e23901c1b1dfd24f7e92c2d8804194"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0288.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0288.md",
+   "bytes": 191,
+   "sha256": "ac208f3b9914f5960dfff136b96fdd0d76aae5e5191c6d80b0cb0f72351dede9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0289.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0289.md",
+   "bytes": 19388,
+   "sha256": "d919564a00c79345be85fc51e70f409812fdc44ac25d9bbc077491d348603b30"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0290.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0290.md",
+   "bytes": 27150,
+   "sha256": "f8cc8bf79e760841b65792d458d18138a10a4fba270762699f3d33cbd0b60219"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0291.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0291.md",
+   "bytes": 6320,
+   "sha256": "4732ee8262b5a767bc91e120c12ee27da431fb296bd4130260a0a592750088e6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0292.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0292.md",
+   "bytes": 9561,
+   "sha256": "b313f2eeee4232803a0715593cede09769a388990073f76bea0ffa127942ec93"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0293.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0293.md",
+   "bytes": 7083,
+   "sha256": "67179e0651649e951d862cf08edced48af8855d1401afeeb787a2fc8bbf15a01"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0294.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0294.md",
+   "bytes": 9275,
+   "sha256": "9ea95b1f36603f78a16d1cb745eb1d39201cdbb2a0aec52fded4dc913d3d450c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0295.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0295.md",
+   "bytes": 8699,
+   "sha256": "93297b3c14a6340b84e5ce0ea437560f1c20bb1c04089f7d0f3acb720438d973"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0296.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0296.md",
+   "bytes": 6671,
+   "sha256": "079b924edf0d04243dd6fe77cacabc6a7bcb2c456b233c3e7dc519f8ff8821a4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0297.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0297.md",
+   "bytes": 17371,
+   "sha256": "9ad340258704f39d3d71df6c6d2601c2d94c5d8e9ccf10aaf9d36b367f70f987"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0298.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0298.md",
+   "bytes": 3473,
+   "sha256": "63763ab7999a80a05602f7af116c200ef4ee3184b5b5a75e3718d2157b66f2ae"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0299.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0299.md",
+   "bytes": 7171,
+   "sha256": "e6032ab58e805ad42521fa6279abad023aa5eaff27d19fb7f993ecc64708d4d2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0300.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0300.md",
+   "bytes": 5384,
+   "sha256": "617da3293d0115f0fdecc7cb88c31019d13512b4f073b9f5f8b8027f655daff0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0301.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0301.md",
+   "bytes": 4928,
+   "sha256": "2826662b3380217acce9f65a1d584887c1f4f70019219a8db16fa2bb1c91cfde"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0302.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0302.md",
+   "bytes": 3787,
+   "sha256": "7e59be4ca0b5e74c45146d8a6c7af9a2169f34d1a80330d25bef104c6045a9a8"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0303.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0303.md",
+   "bytes": 3020,
+   "sha256": "3a579876bb85cc12efba7d57f6c5f854c06f929b94ac607703c2071e502c2676"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0304.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0304.md",
+   "bytes": 2472,
+   "sha256": "840b861cdcd81219ad59c896aa8f2d853762d3a2bac82a6521d1e1a7176f82d2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0305.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0305.md",
+   "bytes": 2074,
+   "sha256": "db0f23e704027eb6fe28ff8ece9616d29f946cc9c3723c9f9abf233741407f2c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0306.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0306.md",
+   "bytes": 2515,
+   "sha256": "f941052614d8025e76a91dc8e141b26e435c37081c3703577c4cb276f6c8f37d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0307.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0307.md",
+   "bytes": 5386,
+   "sha256": "4ed2cb0d595066b0bb631f7afed1990a67bb94baa18e96774effc6a5c889802e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0308.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0308.md",
+   "bytes": 1406,
+   "sha256": "4d61fa7ef0c02c1bd516416b9200e163213394b17b9fdcac9cb1736741f5aa00"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0309.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0309.md",
+   "bytes": 1368,
+   "sha256": "e95aeac3e81cf7846f00b8fab0f284df5089b1fd8d0e21ba0f7ee6468a2b6c3b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0310.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0310.md",
+   "bytes": 2806,
+   "sha256": "aee7e46a59e91c5bee767bac3e5cb6f3e9ae87915b18d241f0e2d5f611dc2438"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0311.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0311.md",
+   "bytes": 8089,
+   "sha256": "cb66bdb1e0011a239da439130779d3ab00791c3b96b850a39e96e8cfe4044080"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0312.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0312.md",
+   "bytes": 1305,
+   "sha256": "273157d1165c383cba1a73866b9694022026b1ab76d9077761c65ce8284cb89f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0313.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0313.md",
+   "bytes": 201,
+   "sha256": "80b183ad11d7748c7bfe09db7d4d5edf428130d5b6fe3a27f9634e0560ac23a4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0314.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0314.md",
+   "bytes": 185,
+   "sha256": "8e892547424391e9c5800340a1096bf4db58f0ed81390cd1138d62fb20af8711"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0315.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0315.md",
+   "bytes": 1269,
+   "sha256": "a092d5d342bd6e788170fd4f7b7dbad4461d4202034b9fa2dc81403d8c43ba10"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0316.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0316.md",
+   "bytes": 209,
+   "sha256": "a40905a14527fc93ef4cf2dd1afdff8506b114e9339a58d657cfd5cd834d2cac"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0317.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0317.md",
+   "bytes": 5191,
+   "sha256": "0b56ee73d01205c21696774888ae09f8553675aaccdca0198f59517d08d87e0e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0318.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0318.md",
+   "bytes": 205,
+   "sha256": "2fafc639e4b4b3b9d5a167c3cddd4f62025e76abfa2e923d2641c261458535fa"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0319.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0319.md",
+   "bytes": 264,
+   "sha256": "933a071cd4f643e8705c6a7603eb794132cc848e65c031921463b8f675ada2c5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0320.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0320.md",
+   "bytes": 171,
+   "sha256": "e363a3ee41b3e26ef4f363eb530de2aa2bec0322070420860a83639b8a5af22d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0321.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0321.md",
+   "bytes": 189,
+   "sha256": "7ff1e0879988d11a73095ab167b226c72d9f88bb9df325e08e07f60c2b308afa"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0322.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0322.md",
+   "bytes": 197,
+   "sha256": "9ff4e13f5af0db9ba252a4c5eff9b3d3b9c47e6e68cd37196dfe9dad3bccfd26"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0323.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0323.md",
+   "bytes": 197,
+   "sha256": "f1d8faab429f6274aab959f453f7224579f27897600c3d604a1c837deead1526"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0324.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0324.md",
+   "bytes": 199,
+   "sha256": "92c9d455f6bfc1b82ac7174f01246ed7975330b5bdefb00070bb0a0981a2b1cf"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0325.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0325.md",
+   "bytes": 189,
+   "sha256": "3b4fad989b0b0fc5b6e339fa11af9cd8933f055de672aa11d4d652f9c39b1cf2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0326.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0326.md",
+   "bytes": 181,
+   "sha256": "336a1a4946de6188004158f7b05797d376218f3ff405da24a8b55ca4959019c6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0327.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0327.md",
+   "bytes": 179,
+   "sha256": "4b26a3237bf7f9a1a781a7523b29339af0aa0a73f0cb66520de6503a68092dc3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0328.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0328.md",
+   "bytes": 201,
+   "sha256": "1d2b913a1314d0b551c2e092e344fe1fd92b725814769f3fbbebb319f41164af"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0329.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0329.md",
+   "bytes": 201,
+   "sha256": "caed19f3916953b6b3263023270c81e264bda66ecb6c892437f644552e78ad0e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0330.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0330.md",
+   "bytes": 189,
+   "sha256": "7800a29befa0d748a4f948430f5557246d10f1fb939d222d9d198471e2efdec4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0331.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0331.md",
+   "bytes": 189,
+   "sha256": "51d3cf3d48f9c89032b8e0949b3ca609445ffa39036f0b199b107d092adb1586"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0332.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0332.md",
+   "bytes": 191,
+   "sha256": "68516344037399878d6908aa7f17af734994403cd4629c8f988b77eafc250a4a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0333.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0333.md",
+   "bytes": 205,
+   "sha256": "12c923576a081a3e7583b31ffed808c708b69cc242f4af0d20087d0ddc98398e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0334.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0334.md",
+   "bytes": 203,
+   "sha256": "d7fcd0397b5b486efad85edd37209dff0b923fb1a7d1e4ce30f95f7599f773ac"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0335.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0335.md",
+   "bytes": 201,
+   "sha256": "e7b1295963080da11d3ef92523f5dcf8e8548d0d3af10de6ce98944f3fc3edbc"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0336.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0336.md",
+   "bytes": 207,
+   "sha256": "cbc88174e71d115fabda6e8d1faeb5c461cc09656f3d1eafa629c1fba477c720"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0337.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0337.md",
+   "bytes": 209,
+   "sha256": "88aa7968191df11f4dbd9d9ebff17c32d4b761390dd37aae703cc28de160d016"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0338.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0338.md",
+   "bytes": 195,
+   "sha256": "61aa394c6c7f0c9da0e56112568de93796c9a2bf6a588245c0cc3bf68d5c5627"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0339.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0339.md",
+   "bytes": 199,
+   "sha256": "de105ade7a59c68fc862fe4ab10f43d5bc62e9531c9d3d1b94303427567ba1fe"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0340.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0340.md",
+   "bytes": 211,
+   "sha256": "47439f86832bc3fb8a7095b49e3bdc961739ac73454f5b5520fe7d6ad52853a4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0341.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0341.md",
+   "bytes": 234,
+   "sha256": "79970a9d2cd82dd1f9c10a3230b0908885a70353860e4829d43aab8efed521f7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0342.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0342.md",
+   "bytes": 181,
+   "sha256": "3d42ab3b8a4ddb268cc1fdb2c431061367a3060ce8f175c3f431d226a61c1f82"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0343.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0343.md",
+   "bytes": 3530,
+   "sha256": "a1f4dd30f7d92581bbdf482ab336e87add6dda1e2fb19f033fdc6c2378fe503c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0344.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0344.md",
+   "bytes": 974,
+   "sha256": "b80caee566f92d4b7f2d121d140df0fbc80907ee62a504472d094139a554410e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0345.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0345.md",
+   "bytes": 203,
+   "sha256": "7c9b718d9e9dc32b586eff96bb8f994b21a5751b89fdb10e09a96e7e994fd90c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0346.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0346.md",
+   "bytes": 201,
+   "sha256": "37f6140b30fa64afaa83e4a44c8a6c4bb2a7df4ffc1feeec6af34d141ff308bd"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0347.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0347.md",
+   "bytes": 193,
+   "sha256": "fa674411eb0d378c9ac4001888b050b7f08b24d44cf607cf08c5132670a13916"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0348.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0348.md",
+   "bytes": 11304,
+   "sha256": "0d78ca79201d13e39b070daa98609cf57ffe7b00114c8849cdaa17d9e6a61d0d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0349.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0349.md",
+   "bytes": 223,
+   "sha256": "1825d15096dbe045fd81b068ed5c5d773556edef0379f4e9d4a4f23037afff23"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0350.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0350.md",
+   "bytes": 193,
+   "sha256": "702bb32f5cb84a1b55a88438c0e03c3e9bdb576f16899ea0371077edc0183b9d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0351.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0351.md",
+   "bytes": 207,
+   "sha256": "25e442c1ace01018951393732e1ed23325a14e47216b6e78d4dd533c1e4cb132"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0352.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0352.md",
+   "bytes": 205,
+   "sha256": "680f314bc95b8ffbe9cce6373efb11d2607491a7d4df1ebed3a3a1d48fa9e6e5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0353.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0353.md",
+   "bytes": 225,
+   "sha256": "18057dc474ed3a223da6df27ded2ba9668c5c20929a3a571436d0690c681d309"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0354.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0354.md",
+   "bytes": 4029,
+   "sha256": "e81c8b28f7221fd3ae1f51279b7e4450783998d5cf5a07c6edd73ccdd4e228ee"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0355.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0355.md",
+   "bytes": 1338,
+   "sha256": "5ce2ecf5411278606d2f6cec0da31d4d2a1298fef3034e1396e9e858e8455feb"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0356.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0356.md",
+   "bytes": 193,
+   "sha256": "7591b98fb42d5ea53c1b07f0aa29c8ac1434af56c47fc2dd10d4f52cc622e2bf"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0357.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0357.md",
+   "bytes": 4401,
+   "sha256": "610521f6a99f12e91c1d49ad5d59dc1c41f8c54b54371960d2fa5c622e5f214e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0358.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0358.md",
+   "bytes": 187,
+   "sha256": "7bb7c3ad14c4aebc7bff0437cd14e98c8f52996bf7b627dd1142508bf6a7a734"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0359.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0359.md",
+   "bytes": 187,
+   "sha256": "9c7854fadd41578026e7e3d5595cf7018342848f1aa91942d671b9765ffad1d7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0360.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0360.md",
+   "bytes": 3514,
+   "sha256": "fb4a095f905d311e646d63a86bf98002f87749e30c0b8c562d32eda42970a713"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0361.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0361.md",
+   "bytes": 1328,
+   "sha256": "2523207b10812dbd03a4109b921a57dbaaa8cc21b93092a7fbb64b9707d7e2ca"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0362.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0362.md",
+   "bytes": 189,
+   "sha256": "b097ece99f53a3bd95df9f62b62f13adfc59edf435c460dbe7ba49ff6db9ca54"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0363.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0363.md",
+   "bytes": 187,
+   "sha256": "9e8d568e0a41c011dc0677afbc8a75ef6283adafbfbbfd20797dc959ef94b8cd"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0364.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0364.md",
+   "bytes": 185,
+   "sha256": "0804dd0c46d9745c38241fff9d4d4be264f2dfd3c52293a7d31ed1e8b95a4592"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0365.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0365.md",
+   "bytes": 187,
+   "sha256": "4dcb5d1792991ec061fab2567a1e70bfd2b4b7aa2f1aa85ba714e20545c9e245"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0366.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0366.md",
+   "bytes": 187,
+   "sha256": "0ab36385a2990745b9e100f11653cef306ebec92607ba99d70813a8d39ebc489"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0367.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0367.md",
+   "bytes": 201,
+   "sha256": "21fbc26df75c1d6d35dcb8146be3ba1f400e628752d5cf9554a6b883a4d3de39"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0368.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0368.md",
+   "bytes": 203,
+   "sha256": "3969ceffd8828cd76a45539fb1c7e88b0a60cf7595adc7b254f662c2d3fc881c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0369.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0369.md",
+   "bytes": 205,
+   "sha256": "2d97b6345221daf6aecf4c02b940e19d68c49f6ea151b1182a827844b4df2247"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0370.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0370.md",
+   "bytes": 195,
+   "sha256": "977f2e72a1e338a2b54deef6a6459eda9858089f12b586bf039401b9ea86eaad"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0371.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0371.md",
+   "bytes": 203,
+   "sha256": "95f1b4264b925f3b6eea5f855426e6896574799ec51e7d0ea8ccfd31f97efb91"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0372.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0372.md",
+   "bytes": 211,
+   "sha256": "57c89cc76376b0fec663f2a1d511930f47c0584237d59448bab24c7f27ea495d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0373.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0373.md",
+   "bytes": 193,
+   "sha256": "c358b1a6d808292ae503f38895a60d49806353301b47f77750b113a4ace76d11"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0374.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0374.md",
+   "bytes": 193,
+   "sha256": "50e0e5685e6b5c92f669749d86ff12a74332dd5f750fe98c774d165277675b86"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0375.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0375.md",
+   "bytes": 203,
+   "sha256": "5cf63d6d300c2698bb59aef94afad25824263ad44b18e3073c402d8ae848ef78"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0376.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0376.md",
+   "bytes": 205,
+   "sha256": "f89ab8964036d934a526393565cf841da6b828b9e7578206d34e5497a6b79119"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0377.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0377.md",
+   "bytes": 191,
+   "sha256": "cccd16020236758e48f3992844862e85d407329e3cc4b5ceaa2b33430e3c9953"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0378.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0378.md",
+   "bytes": 205,
+   "sha256": "c9e74857f6184b0123b86e7f1b612d1041752de40c89bc8f873d3948b814a9e4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0379.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0379.md",
+   "bytes": 197,
+   "sha256": "a25e41856227ce20797070671b4ef6f98aff79aafdd7be06a8296f27ba31431d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0380.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0380.md",
+   "bytes": 193,
+   "sha256": "e51f1fd3bd21d5b6c98fc5cb81ba305e9d403c07c2152e5ab94e0698231349ac"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0381.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0381.md",
+   "bytes": 179,
+   "sha256": "11eefc8534fadc88edf4703710948440288ab8def97e07c997e08b70cefa08f9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0382.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0382.md",
+   "bytes": 287,
+   "sha256": "1ac7a7c3a167ce2e96a128e4831eb3ff9f5312752e4219a1f3b80ff2c9f09322"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0383.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0383.md",
+   "bytes": 187,
+   "sha256": "e27dc5a3a61774e799183cd43c591235dabaffb5b76c8174a37b2e528ff39fc4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0384.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0384.md",
+   "bytes": 183,
+   "sha256": "07bff1e677df43a0cbf39e9bf526d23e35f7a7bf429460409f0481fbe617f095"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0385.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0385.md",
+   "bytes": 211,
+   "sha256": "dffdfc2413da3d1e7b6d7bab8b0596b605f1f04b308a2b29c4423358cd27dda7"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0386.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0386.md",
+   "bytes": 185,
+   "sha256": "85469f592cca968c3e3e29f2ff07ca99fd799f12dad6126521f5da2bcf91d80a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0387.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0387.md",
+   "bytes": 189,
+   "sha256": "f2ed9e461f895e5dd8d4a956cb09d0d663aa0f8b74000e9c053e5218f85d224f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0388.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0388.md",
+   "bytes": 179,
+   "sha256": "e6254dbb606b776149d9327d8e9b1ad883bda1fe356059fd3f665425f660e0f8"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0389.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0389.md",
+   "bytes": 185,
+   "sha256": "2f186a2fa514c298cfa8c3fd402388b1869eaec47749db1c4e731a8fbd762853"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0390.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0390.md",
+   "bytes": 207,
+   "sha256": "ddc794f8023b4d74e0c3d01d37d033de32623b044ddbf70cb6dfc3a9ca89bf29"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0391.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0391.md",
+   "bytes": 197,
+   "sha256": "26c1570a72658d503d04bac01ef1c26cd926d644c2769092aa7934ced092959d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0392.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0392.md",
+   "bytes": 209,
+   "sha256": "819148b1675aa48b4a35778db20cb67a2e15ea85552af5c9f8fb8b65ee32d9fe"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0393.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0393.md",
+   "bytes": 195,
+   "sha256": "8c85a5cdfebbbbc3b7adc5c8b755bc9fcc5b9f317a71f7d924b979de451fefc5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0394.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0394.md",
+   "bytes": 189,
+   "sha256": "10994861e8a055508b5c35916724eba165d0bb5c54bc3682d3cccb382b14bc2c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0395.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0395.md",
+   "bytes": 545,
+   "sha256": "5b0117c95e4dbed75f4bf9d76e4d8a8c740a393a9607c0fceac4b8876e3788b1"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0396.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0396.md",
+   "bytes": 199,
+   "sha256": "94826a7a913ac23f89535f4a986f23fccdb1a6c75ab8979e5cf62f7fdce1fecf"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0397.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0397.md",
+   "bytes": 197,
+   "sha256": "4839a4c3ce64503da181a31644e6c4970fe0f6bf79131d7a0fc77688e4b76436"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0398.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0398.md",
+   "bytes": 1870,
+   "sha256": "03df14472b3d811edcb0735985cd64ad6a46edac6b81eedca59137e961f11544"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0399.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0399.md",
+   "bytes": 165,
+   "sha256": "93d75b0445a37759e0b821117793dd7af78324eaaf0ad02ac8628cb742c06fa5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0400.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0400.md",
+   "bytes": 207,
+   "sha256": "e2511bfbffac8d892dc69b4a9bac5d1dc454fb8d0a6d3aebdb9f25d8445843d9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0401.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0401.md",
+   "bytes": 215,
+   "sha256": "2f6982694b0b3e2e2fa825784f5df086da7361d70901759ff0984fa3d2bf2852"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0402.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0402.md",
+   "bytes": 191,
+   "sha256": "90c74658da4260bae7e5b1c3800d6758eaa281fbe56ee18cf62dc069383afe83"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0403.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0403.md",
+   "bytes": 199,
+   "sha256": "f901ae54bc6973a24dc1f5f47736921478587cadb4fb2facc8b89b3cd2fba7da"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0404.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0404.md",
+   "bytes": 197,
+   "sha256": "51b10d94bfe40f50ca5092d4b30ceb0a912be7e84de9ae5badb5cee953e82520"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0405.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0405.md",
+   "bytes": 199,
+   "sha256": "7d6a48891950f7ea20de0ab98746b3b20b0d1ab216947ab04f0bd1200c02e80f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0406.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0406.md",
+   "bytes": 197,
+   "sha256": "5d0d2a1d373ebb436f74e4a9a1e182f53f546d7a8097e164e502822e9412f8ab"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0407.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0407.md",
+   "bytes": 171,
+   "sha256": "8d7d4ded50e9845992155afa3273f5450235b256b1e4c359a339253e71e54b79"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0408.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0408.md",
+   "bytes": 183,
+   "sha256": "67e527fe144f35a08ce59d699f0fc03a245d07294857119d437f6f42308e6459"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0409.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0409.md",
+   "bytes": 183,
+   "sha256": "defb63d1b41a9346a103323e8181568108c3e2e75c6e076227e95b7ab5d0ac33"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0410.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0410.md",
+   "bytes": 191,
+   "sha256": "457a366239727f037224a750ef4323fda48ef0351033ccfd2fd25dafadcc59ce"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0411.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0411.md",
+   "bytes": 187,
+   "sha256": "442bac00decf332a5fc0cf4faac22a828656d3b6fa22282f22ca31084d6fc83e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0412.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0412.md",
+   "bytes": 193,
+   "sha256": "3b6d99826c27608e058619db12d5a2ad5ba8c7ab8b49d07e2f7f9ca6ad93cc1f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0413.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0413.md",
+   "bytes": 193,
+   "sha256": "c448245b8b9243b4bbd7fe28a865a95e55cd779831e84fffbd1e34034db905bc"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0414.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0414.md",
+   "bytes": 205,
+   "sha256": "1f086c205478de2119041f93ba2e54cbce9467c3fda2964482f77cc78b77fb9c"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0415.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0415.md",
+   "bytes": 330,
+   "sha256": "ef20cffe9a455ce2a2bdad89d2dacc5ea1bcfc9cf5bae9c1d80315db32cc8d45"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0416.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0416.md",
+   "bytes": 167,
+   "sha256": "ebce32e4fe65677c562cc442818a1acf2c66fff8c35cca8231fc7899f901a4d6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0417.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0417.md",
+   "bytes": 187,
+   "sha256": "eee8c66f2255aec95c513c055d4ba747668eaf962a3b51fad5926d31b59187f5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0418.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0418.md",
+   "bytes": 213,
+   "sha256": "c90a65d622747bf837c2b64d062c6844c2de8825e54b440de6357182d4414a1b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0419.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0419.md",
+   "bytes": 1345,
+   "sha256": "29463391832b0ba4875e9d5d3279bd63482f76390fb409543aa549d6f814bf74"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0420.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0420.md",
+   "bytes": 197,
+   "sha256": "b9467a0533a543041e4fc05b4a00b5426b532e183c92b94946857085cfacbe08"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0421.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0421.md",
+   "bytes": 201,
+   "sha256": "5f4d533368be2a30c1b124c3e61d58ddf3c8eb2fd9520e6d67968fe8cf1b2e8a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0422.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0422.md",
+   "bytes": 201,
+   "sha256": "1e8cd374d70527ea0607910edd43b93885a2fe111eb98c4e343baa4ebed75982"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0423.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0423.md",
+   "bytes": 193,
+   "sha256": "cdcd745d1544713b6ab45f828e5a8059879e6b9e36e6676fb04ef4ee6da9a00b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0424.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0424.md",
+   "bytes": 185,
+   "sha256": "b22b4330ff8f68c48eea81a5afecedd285d7b3fab3a5bf8bda9badfaac3107aa"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0425.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0425.md",
+   "bytes": 185,
+   "sha256": "01afb543d305aa8ffba3e0abe9a00b3d3e0c08c827462a038fafb72eb400018b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0426.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0426.md",
+   "bytes": 217,
+   "sha256": "95d90a7560567a3194f5bd37cbd1161c6351364dde79f130a847388afaf21270"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0427.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0427.md",
+   "bytes": 207,
+   "sha256": "26e825de03ee1c325716e839fb7ec52309566f69de59f83526a18ba655afe2d2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0428.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0428.md",
+   "bytes": 201,
+   "sha256": "3f3b17f78ef48a9178589bbab87f4fa1eb38671f7c0e67cff63cd43f5eccc6a6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0429.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0429.md",
+   "bytes": 369,
+   "sha256": "573a69b845d6362ca81890ec46c1771a68361991333b3d2319fb4414b8e4ff8e"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0430.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0430.md",
+   "bytes": 217,
+   "sha256": "e33f70d683c184e6d06c1d3a5929d005ac665bc474f1b7f6b54a1a2a596f1067"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0431.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0431.md",
+   "bytes": 239,
+   "sha256": "4acdee281962aabc8ce4a5bb69ecde921c2f960a4cf91fe87750c4667540934b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0432.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0432.md",
+   "bytes": 231,
+   "sha256": "8aa7ae2952a7653d885867e4df393868d82172c19fe5b4b6bd1217919a4d0989"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0433.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0433.md",
+   "bytes": 201,
+   "sha256": "3bd9bbcae809cf083b123bbf80f8a5b8c16c767c4fde36b815bdaad588c3d825"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0434.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0434.md",
+   "bytes": 189,
+   "sha256": "4b33d05a584879a31e57d37846d0554d2d15fc65d674da8c4d3c7b4a41f995b4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0435.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0435.md",
+   "bytes": 193,
+   "sha256": "b936fb9dc92bd8092729ff4468b8345a79c905b3b71dd8f834b70c56c6a02684"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0436.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0436.md",
+   "bytes": 213,
+   "sha256": "fd939b47817e79bcba91624da2557e30c6d05b3e5b97c3001dc56b5a9aedf562"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0437.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0437.md",
+   "bytes": 217,
+   "sha256": "ea421cf146246dc4775355c18bfb9c172fba97c880b9d8b7c3aff507225a19f6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0438.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0438.md",
+   "bytes": 209,
+   "sha256": "9a41c1664fecc0dea5cdcbb076cc9e1a411c5a8d0633b0f0abf21780e0f7470b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0439.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0439.md",
+   "bytes": 205,
+   "sha256": "b3803e54ccae05600cf86eef4cd3b713681ee481abf8156cc15cb6db4b59493b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0440.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0440.md",
+   "bytes": 197,
+   "sha256": "bad6b9609248da028d80217f1e0f4a515acf140e7fa9b9402f0220013e13f9ff"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0441.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0441.md",
+   "bytes": 201,
+   "sha256": "9413a06b3be612a79f3a8222c74136c2db21e36f5d4a416492396846107eb4b6"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0442.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0442.md",
+   "bytes": 235,
+   "sha256": "18a775690d701a346b4b2f2e8b556c2154d12405657e8d0e1266f50284fe2d32"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0443.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0443.md",
+   "bytes": 215,
+   "sha256": "e03bdb4ac954f2f165adbdf16b9f0d8fceda27c29b676b280e80ffbe8c681c98"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0444.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0444.md",
+   "bytes": 211,
+   "sha256": "6a27ae1244aca14e4f1922380aac04519f7195cf59aefae0d7b74ceb9d9c3dd4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0445.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0445.md",
+   "bytes": 193,
+   "sha256": "dad6611721259a8bffffea8de5184a96998dcb0dd3857dc37ecbcb7bca5b269a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0446.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0446.md",
+   "bytes": 189,
+   "sha256": "b1ba4770f715c2bebe7b844ccdaaa705a9e0568c8b91a598e9e18c2e1d7c3c4a"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0447.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0447.md",
+   "bytes": 213,
+   "sha256": "c48cac67c823a675ed845875bfd6ed11e060aa64ee1c986df82f69531525fbde"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0448.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0448.md",
+   "bytes": 201,
+   "sha256": "df2ada694e86d28d208d390f1e66e72c2e9c4ef4eeb8df80e64e408bc865bdc9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0449.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0449.md",
+   "bytes": 281,
+   "sha256": "1bd5a083c7a51b08f27f8b3e2ee395564d8528a1f785693e2d17fd19fef4174d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0450.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0450.md",
+   "bytes": 289,
+   "sha256": "c5dcaa0bca5976c9b80086a94e9f0061af710e4380cddcbc287ea268e9250a6d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0451.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0451.md",
+   "bytes": 219,
+   "sha256": "efde1f0bb0ca1e17ad41cfc73977b1c0059ec9006857c00a354b0a0eff21e476"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0452.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0452.md",
+   "bytes": 217,
+   "sha256": "9bedcb7fe0388f29cd5edab60d06a252ec279f0eb4f9e9507b6589db5bdb4dd9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0453.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0453.md",
+   "bytes": 205,
+   "sha256": "ba88b03f6c32656773c31b7bad28622ef3c580748000b9439b83531fc120398d"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0454.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0454.md",
+   "bytes": 215,
+   "sha256": "2b6c83f3959d6b2ee82f21f868de247a391b083fd6b94efedf064dd149112fde"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0455.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0455.md",
+   "bytes": 187,
+   "sha256": "b97831feaf37273f8b1d554c9792e8ad63f7bb1cf0618f20fba1e2172d807769"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0456.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0456.md",
+   "bytes": 213,
+   "sha256": "d3cdeaff84217b0338b3165620bce5466ed916242d0c618737b90e8d5c61edee"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0457.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0457.md",
+   "bytes": 187,
+   "sha256": "7f3134c1c5640ea7bafdb0d7f6d9c8ca017b7ec9f7c79472f7c92f9f01ca2fd5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0458.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0458.md",
+   "bytes": 404,
+   "sha256": "de10055d9ac0c1a1672c45eb6d4835166503a6532c7240c18115cfa293aeae91"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0459.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0459.md",
+   "bytes": 1131,
+   "sha256": "c231796bb69d6b0f803caef7225d0f03dfa026e8bbf9bac959b0c61a5addedc2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0460.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0460.md",
+   "bytes": 187,
+   "sha256": "462f4683bee1aa39720ef84e85efe111111ef1e390870f8ffca2db34ac269de0"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0461.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0461.md",
+   "bytes": 199,
+   "sha256": "a91628dfb8152d6e330f75597e54efb82028630da3d41bc945fd1e8e5b45e956"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0462.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0462.md",
+   "bytes": 199,
+   "sha256": "3928e1222137a6fd21cbeb399abeba21c787d98b854497f5fa101d90d1643996"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0463.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0463.md",
+   "bytes": 452,
+   "sha256": "d4f6b5ea35798c60d1e798c89ac7bcb32a7427a9c7a718dc5e3730e3c20d3171"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0464.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0464.md",
+   "bytes": 376,
+   "sha256": "231a8ffd60d1fc136f83714a77588433fd4733be955df5692ac1182f5c7c1069"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0465.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0465.md",
+   "bytes": 951,
+   "sha256": "bc00392a71ce81dceb88fdaa3d6b295630440f806e75abfa15174c2ed3306e6b"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0466.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0466.md",
+   "bytes": 1369,
+   "sha256": "97cc6ac93958a5feed623a7e4f3cf517587848ed709e9768c5f574e4925efb14"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0467.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0467.md",
+   "bytes": 432,
+   "sha256": "98b10c4cd439bc3d51e631e5cb2a3cd4f26c5110d9468f3ea605a580b24d8b50"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0468.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0468.md",
+   "bytes": 561,
+   "sha256": "339f655c430a5795d154625646173f88c329199875edb2ecc06023b3af41bcaf"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0469.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0469.md",
+   "bytes": 412,
+   "sha256": "26f062e3d8dac73da8bc6b7e5c25d2eca9521237a08ed415a47cbef35c453893"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0470.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0470.md",
+   "bytes": 1752,
+   "sha256": "0a8128c11ba86b84e8c98969eee57fcfa9b89385d1639dfdacd293d33af0bb56"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0471.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0471.md",
+   "bytes": 747,
+   "sha256": "76232a40d7ac2937687bb4fa9de47d8c22cb059003e096ecc75a18cd31fe1879"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0472.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0472.md",
+   "bytes": 7869,
+   "sha256": "5a232f73726177a40b5a765d109a2a73a9bd021101167b55c202ba5b5ce91da4"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0473.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0473.md",
+   "bytes": 2053,
+   "sha256": "ac43585b0995bce5e94f31c89528a5ffa4e5272c7dc9a5dbb4a5d0651bebae0f"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0474.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0474.md",
+   "bytes": 2154,
+   "sha256": "9614a3d3338f888adf3f54fbcbfa14aecb07bdec9ad6db2ad1ed9135876b58d2"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0475.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0475.md",
+   "bytes": 696,
+   "sha256": "8c460584b02d6d4716610ee5c100dc5e092087d28465da562560fe2266b95503"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0476.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0476.md",
+   "bytes": 763,
+   "sha256": "0b3e5244b25deae598d126b0892e3bcafa4a3ab5e278de97ab04eeda90357fe5"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0477.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0477.md",
+   "bytes": 1793,
+   "sha256": "e0dd085ff362cfb942047e12b11ef70538b6e610a9ccf03b3aeff5e604928937"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0487.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0487.md",
+   "bytes": 16489,
+   "sha256": "872e53e96753223702049b76b6eb749164672831edbdcb49fabffb33540f2334"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A0488.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A0488.md",
+   "bytes": 11771,
+   "sha256": "aee4bacb0191b24c1a55e69823d1bbcf1c4ba5fbf76344e31589700968e93559"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/A102_camera.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\A102_camera.md",
+   "bytes": 2443,
+   "sha256": "0cbefc74ec59c7f68ece47f9b78dde3484ebd1f42fe26a7611ad5e3d463345f3"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/port-registry.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\port-registry.md",
+   "bytes": 7973,
+   "sha256": "9da50d4587f8acfd46ae9da4e1521163d5c915c1766c655c0d094e32a62263d9"
+  },
+  {
+   "repo": "dsh-local-service-center",
+   "repo_path": "data/assets/docs/局域网SSH互连配置.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\本地服务控制中心\\data\\assets\\docs\\局域网SSH互连配置.md",
+   "bytes": 3372,
+   "sha256": "df4ab37a3e6a7c94615f1eccff272b5ba72122f7ac336c35613ce4736c579557"
+  }
+ ]
+}

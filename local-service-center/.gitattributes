@@ -1,0 +1,12 @@
+# 字节级还原：禁止换行符转换，否则 sha256 与 manifests/file-hashes.json 对不上
+* -text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.gif binary
+*.webp binary
+*.zip binary
+*.woff binary
+*.woff2 binary

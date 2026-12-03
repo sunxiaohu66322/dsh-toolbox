@@ -1,0 +1,12 @@
+{
+  "monitor_enabled": true,
+  "interval_seconds": 15,
+  "show_system_ports": false,
+  "tray_notify": true,
+  "confirm_dangerous": true,
+  "start_wait_seconds": 45,
+  "stop_wait_seconds": 20,
+  "http_timeout": 2.0,
+  "auto_recover_limit_per_hour": 3,
+  "window_geometry": "AdnQywADAAAAAAAAAAAAAAAABRcAAANLAAAAAgAAAAIAAAUVAAADSQAAAAAAAAAAAyAAAAACAAAAAgAABRUAAANJ"
+}
