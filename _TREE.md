@@ -1,7 +1,7 @@
 # 文件全量清单（_TREE.md）
 
 > 本文件由同步引擎自动生成，给外部 AI 一次读全结构。
-> 仓库：sunxiaohu66322/dsh-toolbox · 文件数：692 · 总大小：3.7 MB
+> 仓库：sunxiaohu66322/dsh-toolbox · 文件数：691 · 总大小：3.7 MB
 
 ```text
 
@@ -17,7 +17,6 @@
   local-service-center/SCHEMA.md                                               3828 B
   local-service-center/_diag_map.py                                            2415 B
   local-service-center/_fix8765.py                                              783 B
-  local-service-center/_ghpush_selftest.txt                                      48 B
   local-service-center/_probe_dump.py                                          2303 B
   local-service-center/_probe_map.py                                           4163 B
   local-service-center/_verify.py                                              1209 B
